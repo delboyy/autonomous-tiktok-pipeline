@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,72,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,10,10,380,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.98,Default,,0,0,0,,There is a psychological
+Dialogue: 0,0:00:00.98,0:00:02.20,Default,,0,0,0,,trick that makes people
+Dialogue: 0,0:00:02.20,0:00:03.48,Default,,0,0,0,,respect you without you
+Dialogue: 0,0:00:03.48,0:00:04.58,Default,,0,0,0,,saying a single word,
+Dialogue: 0,0:00:05.04,0:00:05.76,Default,,0,0,0,,and it takes exactly
+Dialogue: 0,0:00:05.76,0:00:07.32,Default,,0,0,0,,three seconds to deploy.
+Dialogue: 0,0:00:08.04,0:00:09.40,Default,,0,0,0,,Respect is decided before
+Dialogue: 0,0:00:09.40,0:00:11.04,Default,,0,0,0,,your first sentence. Most
+Dialogue: 0,0:00:11.04,0:00:11.92,Default,,0,0,0,,people lose it by
+Dialogue: 0,0:00:11.92,0:00:12.82,Default,,0,0,0,,rushing into the room
+Dialogue: 0,0:00:12.82,0:00:13.78,Default,,0,0,0,,like they need approval.
+Dialogue: 0,0:00:14.42,0:00:15.36,Default,,0,0,0,,Use the three -second
+Dialogue: 0,0:00:15.36,0:00:16.96,Default,,0,0,0,,entry. At the threshold,
+Dialogue: 0,0:00:17.44,0:00:19.80,Default,,0,0,0,,stop. One beat. Scan
+Dialogue: 0,0:00:19.80,0:00:21.22,Default,,0,0,0,,the room, then move.
+Dialogue: 0,0:00:21.74,0:00:23.08,Default,,0,0,0,,That tiny pause signal
+Dialogue: 0,0:00:23.08,0:00:25.70,Default,,0,0,0,,status, not hesitation. Parit
+Dialogue: 0,0:00:25.70,0:00:27.04,Default,,0,0,0,,with an expansive posture,
+Dialogue: 0,0:00:27.52,0:00:29.20,Default,,0,0,0,,shoulders open, chin neutral,
+Dialogue: 0,0:00:29.62,0:00:31.26,Default,,0,0,0,,feet grounded. Research links
+Dialogue: 0,0:00:31.26,0:00:32.42,Default,,0,0,0,,that posture to lower
+Dialogue: 0,0:00:32.42,0:00:33.88,Default,,0,0,0,,stress chemistry and higher
+Dialogue: 0,0:00:33.88,0:00:36.20,Default,,0,0,0,,power perception. Then weaponize
+Dialogue: 0,0:00:36.20,0:00:38.34,Default,,0,0,0,,silence. Start speaking two
+Dialogue: 0,0:00:38.34,0:00:39.54,Default,,0,0,0,,beats later than everyone
+Dialogue: 0,0:00:39.54,0:00:41.42,Default,,0,0,0,,expects. High power people
+Dialogue: 0,0:00:41.42,0:00:42.42,Default,,0,0,0,,do not fill space
+Dialogue: 0,0:00:42.42,0:00:43.40,Default,,0,0,0,,to prove they belong.
+Dialogue: 0,0:00:43.90,0:00:45.00,Default,,0,0,0,,Try this today. Pause,
+Dialogue: 0,0:00:45.48,0:00:47.30,Default,,0,0,0,,scan, enter. No extra
+Dialogue: 0,0:00:47.30,0:00:48.82,Default,,0,0,0,,words. People will explain
+Dialogue: 0,0:00:48.82,0:00:49.98,Default,,0,0,0,,your authority to themselves.
+Dialogue: 0,0:00:50.62,0:00:51.70,Default,,0,0,0,,Save this and test
+Dialogue: 0,0:00:51.70,0:00:52.22,Default,,0,0,0,,it in your next
+Dialogue: 0,0:00:52.22,0:00:53.78,Default,,0,0,0,,meeting. Then follow for
+Dialogue: 0,0:00:53.78,0:00:54.94,Default,,0,0,0,,part two on silent
+Dialogue: 0,0:00:54.94,0:00:55.42,Default,,0,0,0,,dominance.

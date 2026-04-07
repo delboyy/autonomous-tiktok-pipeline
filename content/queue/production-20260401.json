@@ -1,0 +1,326 @@
+{
+  "date": "2026-04-01",
+  "batches": [
+    {
+      "batch": 1,
+      "target_count": 3,
+      "paperclip_script_task": "TIK-19",
+      "paperclip_qa_task": "TIK-20",
+      "items": [
+        {
+          "video_id": "v260401-001-ceo-manipulation",
+          "hook_id": "h260401-001",
+          "hook_text": "The manipulation tactic every CEO uses that nobody talks about...",
+          "research_ids": ["r-002-machiavelli-fox-lion", "r-013-dark-triad", "r-016-framing"],
+          "format": "forbidden_knowledge_reveal",
+          "visual_style": "dark_cinematic",
+          "target_duration_sec": 45,
+          "status": "video_done",
+          "qa_score": 9,
+          "priority": 1,
+          "final_file": "content/final/v260401-001-ceo-manipulation__20260402__final.mp4",
+          "final_duration_sec": 62,
+          "final_size_mb": 23
+        },
+        {
+          "video_id": "v260401-002-respect-trick",
+          "hook_id": "h260401-005",
+          "hook_text": "There is a psychological trick that makes people respect you without saying a word...",
+          "research_ids": ["r-003-power-posing", "r-008-entry-dynamic", "r-005-silence-dominance"],
+          "format": "practical_manipulation_hack",
+          "visual_style": "dark_cinematic",
+          "target_duration_sec": 40,
+          "status": "published",
+          "qa_score": 9,
+          "qa_note": "Strongest hook — published first",
+          "priority": 2,
+          "final_file": "content/final/v260401-002-respect-trick__20260402__final.mp4",
+          "final_duration_sec": 59,
+          "final_size_mb": 17
+        },
+        {
+          "video_id": "v260401-003-never-explain",
+          "hook_id": "h260401-006",
+          "hook_text": "The reason high performers never explain themselves...",
+          "research_ids": ["r-005-silence-dominance", "r-029-competence-signaling", "r-032-least-interest"],
+          "format": "behavioral_pattern_reveal",
+          "visual_style": "dark_cinematic",
+          "target_duration_sec": 45,
+          "status": "video_done",
+          "qa_score": 9,
+          "priority": 3,
+          "final_file": "content/final/v260401-003-never-explain__20260402__final.mp4",
+          "final_duration_sec": 50,
+          "final_size_mb": 17
+        }
+      ]
+    },
+    {
+      "batch": 2,
+      "target_count": 3,
+      "paperclip_script_task": "TIK-21",
+      "paperclip_qa_task": "TIK-22",
+      "items": [
+        {
+          "video_id": "v260401-004-intelligence-vs-power",
+          "hook_id": "h260401-002",
+          "hook_text": "Why the smartest person in the room is almost never the most powerful...",
+          "research_ids": ["r-022-prestige-dominance", "r-006-decision-fatigue", "r-036-strategic-vulnerability"],
+          "format": "counterintuitive_truth",
+          "visual_style": "dark_cinematic",
+          "target_duration_sec": 45,
+          "status": "video_done",
+          "qa_score": 9,
+          "priority": 4,
+          "final_file": "content/final/v260401-004-intelligence-vs-power__20260402__final.mp4",
+          "final_duration_sec": 54,
+          "final_size_mb": 19
+        },
+        {
+          "video_id": "v260401-005-body-language-decoded",
+          "hook_id": "h260401-003",
+          "hook_text": "Most people read body language completely wrong...",
+          "research_ids": ["r-033-micro-expressions", "r-008-entry-dynamic", "r-003-power-posing"],
+          "format": "wrong_belief_correction",
+          "visual_style": "dark_cinematic",
+          "target_duration_sec": 45,
+          "status": "video_done",
+          "qa_score": 9,
+          "priority": 5,
+          "final_file": "content/final/v260401-005-body-language-decoded__20260402__final.mp4",
+          "final_duration_sec": 52,
+          "final_size_mb": 21
+        },
+        {
+          "video_id": "v260401-006-hidden-lesson",
+          "hook_id": "h260401-004",
+          "hook_text": "There is one thing every self-made person learns about human nature that no school will ever teach you...",
+          "research_ids": ["r-011-tactical-empathy", "r-038-structural-holes", "r-015-reciprocity"],
+          "format": "insider_knowledge",
+          "visual_style": "dark_cinematic",
+          "target_duration_sec": 45,
+          "status": "video_done",
+          "qa_score": 8,
+          "priority": 6,
+          "final_file": "content/final/v260401-006-hidden-lesson__20260402__final.mp4",
+          "final_duration_sec": 54,
+          "final_size_mb": 25
+        }
+      ]
+    },
+    {
+      "batch": 3,
+      "target_count": 3,
+      "paperclip_script_task": "TIK-23",
+      "paperclip_qa_task": "TIK-24",
+      "items": [
+        {
+          "video_id": "v260401-007-silence-negotiation",
+          "hook_id": "h260401-007",
+          "hook_text": "What silence actually communicates in a high-stakes negotiation...",
+          "research_ids": ["r-005-silence-dominance", "r-011-tactical-empathy", "r-018-anchoring"],
+          "format": "unspoken_rule_reveal",
+          "visual_style": "dark_cinematic",
+          "target_duration_sec": 65,
+          "status": "video_done",
+          "priority": 7,
+          "final_file": "content/final/v260401-007-silence-negotiation__20260402__final.mp4",
+          "final_duration_sec": 54,
+          "final_size_mb": 24
+        },
+        {
+          "video_id": "v260401-008-social-contract",
+          "hook_id": "h260401-008",
+          "hook_text": "There is a social contract most people never realize they are signing...",
+          "research_ids": ["r-014-abilene-paradox", "r-034-ingroup-loyalty", "r-038-structural-holes"],
+          "format": "hidden_system_reveal",
+          "visual_style": "dark_cinematic",
+          "target_duration_sec": 65,
+          "status": "blocked_fal_credits",
+          "priority": 8,
+          "notes": "TTS audio done. Blocked on fal.ai credits. Board decision needed. TIK-38."
+        },
+        {
+          "video_id": "v260401-009-likability-power",
+          "hook_id": "h260401-009",
+          "hook_text": "Why being genuinely likable is the most underrated power move...",
+          "research_ids": ["r-035-ben-franklin", "r-029-competence-signaling", "r-036-strategic-vulnerability"],
+          "format": "counterintuitive_reframing",
+          "visual_style": "dark_cinematic",
+          "target_duration_sec": 65,
+          "status": "blocked_fal_credits",
+          "priority": 9,
+          "notes": "Script done. Blocked on fal.ai credits. TIK-38."
+        }
+      ]
+    },
+    {
+      "batch": 4,
+      "week": 2,
+      "target_count": 3,
+      "paperclip_script_task": "TIK-40",
+      "paperclip_qa_task": "TIK-41",
+      "notes": "60-75s target duration per board feedback. Week 2 production.",
+      "items": [
+        {
+          "video_id": "v260401-010-no-permission",
+          "hook_id": "h260401-010",
+          "hook_text": "Stop asking for permission. The highest performers do not ask — they do this instead.",
+          "research_ids": ["r-locus-control", "r-006-decision-fatigue", "r-035-ben-franklin"],
+          "format": "stop_do_this_instead",
+          "visual_style": "dark_cinematic",
+          "target_duration_sec": 65,
+          "status": "qa_approved",
+          "qa_score": 9,
+          "qa_note": "Priority: Alt 1 (constraint framing, FRAME CTA)",
+          "priority": 10,
+          "video_task": "TIK-42",
+          "notes": "Blocked on fal.ai credits (TIK-43)"
+        },
+        {
+          "video_id": "v260401-011-power-sentence",
+          "hook_id": "h260401-011",
+          "hook_text": "There is one sentence you can say that instantly shifts who holds the power in any conversation.",
+          "research_ids": ["r-016-framing", "r-018-anchoring", "r-020-yes-ladder"],
+          "format": "practical_power_tool",
+          "visual_style": "dark_cinematic",
+          "target_duration_sec": 65,
+          "status": "qa_approved",
+          "qa_score": 9,
+          "qa_note": "Priority: Alt 1 (\"What would need to be true?\" cheat sheet CTA)",
+          "priority": 11,
+          "video_task": "TIK-42",
+          "notes": "Blocked on fal.ai credits (TIK-43)"
+        },
+        {
+          "video_id": "v260401-012-never-rush",
+          "hook_id": "h260401-012",
+          "hook_text": "Why powerful people never rush — and what it instantly signals about you when you do.",
+          "research_ids": ["r-003-power-posing", "r-008-entry-dynamic", "r-costly-signaling"],
+          "format": "behavioral_pattern_reveal",
+          "visual_style": "dark_cinematic",
+          "target_duration_sec": 65,
+          "status": "qa_approved",
+          "qa_score": 9,
+          "qa_note": "Priority: Alt 2 (dominance scan, \"timing = rank\" closer, identity CTA)",
+          "priority": 12,
+          "video_task": "TIK-42",
+          "notes": "Blocked on fal.ai credits (TIK-43)"
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "week": 3,
+      "target_count": 3,
+      "paperclip_script_task": "TIK-44",
+      "paperclip_qa_task": "TIK-45",
+      "notes": "60-75s target duration. Week 3 production. Approval dynamics + detachment + hidden tests.",
+      "items": [
+        {
+          "video_id": "v260401-013-withhold-approval",
+          "hook_id": "h260401-013",
+          "hook_text": "The moment someone realizes they have lost your respect — you have already won.",
+          "research_ids": ["r-032-least-interest", "r-028-scarcity", "r-emotional-leverage"],
+          "format": "counterintuitive_power_truth",
+          "visual_style": "dark_cinematic",
+          "target_duration_sec": 65,
+          "status": "qa_approved",
+          "qa_score": 9,
+          "qa_note": "Priority: Alt 1 (RESPECT CTA — strongest engagement trigger in week 3)",
+          "priority": 13,
+          "notes": "Blocked on fal.ai credits (TIK-43)"
+        },
+        {
+          "video_id": "v260401-014-care-less-win",
+          "hook_id": "h260401-014",
+          "hook_text": "In every negotiation, relationship, and deal — the person who cares the least always controls the outcome.",
+          "research_ids": ["r-032-least-interest", "r-019-sunk-cost", "r-036-strategic-vulnerability"],
+          "format": "universal_law_of_power",
+          "visual_style": "dark_cinematic",
+          "target_duration_sec": 65,
+          "status": "qa_approved",
+          "qa_score": 9,
+          "qa_note": "Priority: Alt 1 (LEVERAGE CTA, detachment = strategic oxygen framing)",
+          "priority": 14,
+          "notes": "Blocked on fal.ai credits (TIK-43)"
+        },
+        {
+          "video_id": "v260401-015-compliment-test",
+          "hook_id": "h260401-015",
+          "hook_text": "There is a specific type of compliment that is actually a power test — and the way you respond tells everyone exactly where you rank.",
+          "research_ids": ["r-033-micro-expressions", "r-costly-signaling", "r-034-ingroup-loyalty"],
+          "format": "hidden_social_test_reveal",
+          "visual_style": "dark_cinematic",
+          "target_duration_sec": 65,
+          "status": "qa_approved",
+          "qa_score": 10,
+          "qa_note": "Priority: Primary (best-structured script in week 3, verbal reframe + emotional leakage rule)",
+          "priority": 15,
+          "notes": "Blocked on fal.ai credits (TIK-43)"
+        }
+      ]
+    }
+  ,
+    {
+      "batch": 6,
+      "week": 4,
+      "target_count": 3,
+      "paperclip_script_task": "TIK-46",
+      "paperclip_qa_task": "TIK-47",
+      "notes": "60-75s target duration. Week 4 production. Communication dominance + info control + strategic silence.",
+      "items": [
+        {
+          "video_id": "v260401-016-over-explaining",
+          "hook_id": "h260401-016",
+          "hook_text": "Why over-explaining is the fastest way to destroy your authority — and the one rule powerful people follow when they communicate.",
+          "format": "common_mistake_power_rule",
+          "visual_style": "dark_cinematic",
+          "target_duration_sec": 65,
+          "status": "scripting",
+          "priority": 16
+        },
+        {
+          "video_id": "v260401-017-never-answer",
+          "hook_id": "h260401-017",
+          "hook_text": "There is one question powerful people never answer directly — and the moment someone pressures you to answer it, they are testing you.",
+          "format": "hidden_power_test",
+          "visual_style": "dark_cinematic",
+          "target_duration_sec": 65,
+          "status": "scripting",
+          "priority": 17
+        },
+        {
+          "video_id": "v260401-018-quiet-danger",
+          "hook_id": "h260401-018",
+          "hook_text": "Why the most dangerous person in any room is always the quietest — and what they are actually doing while everyone else is talking.",
+          "format": "pattern_interrupt_power_archetype",
+          "visual_style": "dark_cinematic",
+          "target_duration_sec": 65,
+          "status": "scripting",
+          "priority": 18
+        }
+      ]
+    }
+  ],
+  "video_status_summary": {
+    "v001": {"status": "ready", "duration_sec": 62, "size_mb": 23},
+    "v002": {"status": "published", "duration_sec": 59, "size_mb": 17},
+    "v003": {"status": "ready", "duration_sec": 50, "size_mb": 17},
+    "v004": {"status": "ready", "duration_sec": 54, "size_mb": 19},
+    "v005": {"status": "ready", "duration_sec": 52, "size_mb": 21},
+    "v006": {"status": "ready", "duration_sec": 54, "size_mb": 25},
+    "v007": {"status": "ready", "duration_sec": 54, "size_mb": 24},
+    "v008": {"status": "blocked_fal_credits"},
+    "v009": {"status": "blocked_fal_credits"},
+    "v010": {"status": "qa_approved_blocked_fal"},
+    "v011": {"status": "qa_approved_blocked_fal"},
+    "v012": {"status": "qa_approved_blocked_fal"},
+    "v013": {"status": "qa_approved_blocked_fal"},
+    "v014": {"status": "qa_approved_blocked_fal"},
+    "v015": {"status": "qa_approved_blocked_fal"},
+    "v016": {"status": "scripting"},
+    "v017": {"status": "scripting"},
+    "v018": {"status": "scripting"}
+  }
+}

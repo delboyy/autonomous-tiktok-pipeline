@@ -1,0 +1,422 @@
+[
+  {
+    "word": "AI",
+    "start": 0.0,
+    "end": 0.24
+  },
+  {
+    "word": "is",
+    "start": 0.24,
+    "end": 0.74
+  },
+  {
+    "word": "not",
+    "start": 0.74,
+    "end": 0.98
+  },
+  {
+    "word": "coming",
+    "start": 0.98,
+    "end": 1.32
+  },
+  {
+    "word": "for",
+    "start": 1.32,
+    "end": 1.56
+  },
+  {
+    "word": "jobs.",
+    "start": 1.56,
+    "end": 1.84
+  },
+  {
+    "word": "It",
+    "start": 2.2,
+    "end": 2.3
+  },
+  {
+    "word": "is",
+    "start": 2.3,
+    "end": 2.44
+  },
+  {
+    "word": "already",
+    "start": 2.44,
+    "end": 2.88
+  },
+  {
+    "word": "doing",
+    "start": 2.88,
+    "end": 3.32
+  },
+  {
+    "word": "them.",
+    "start": 3.32,
+    "end": 3.54
+  },
+  {
+    "word": "Here",
+    "start": 4.04,
+    "end": 4.24
+  },
+  {
+    "word": "are",
+    "start": 4.24,
+    "end": 4.4
+  },
+  {
+    "word": "five",
+    "start": 4.4,
+    "end": 4.8
+  },
+  {
+    "word": "roles",
+    "start": 4.8,
+    "end": 5.08
+  },
+  {
+    "word": "being",
+    "start": 5.08,
+    "end": 5.38
+  },
+  {
+    "word": "automated",
+    "start": 5.38,
+    "end": 5.9
+  },
+  {
+    "word": "right",
+    "start": 5.9,
+    "end": 6.18
+  },
+  {
+    "word": "now.",
+    "start": 6.18,
+    "end": 6.58
+  },
+  {
+    "word": "Customer",
+    "start": 6.94,
+    "end": 7.22
+  },
+  {
+    "word": "support",
+    "start": 7.22,
+    "end": 7.58
+  },
+  {
+    "word": "with",
+    "start": 7.58,
+    "end": 7.82
+  },
+  {
+    "word": "AI",
+    "start": 7.82,
+    "end": 8.08
+  },
+  {
+    "word": "chat",
+    "start": 8.08,
+    "end": 8.38
+  },
+  {
+    "word": "agents.",
+    "start": 8.38,
+    "end": 8.86
+  },
+  {
+    "word": "First",
+    "start": 9.3,
+    "end": 9.42
+  },
+  {
+    "word": "pass",
+    "start": 9.42,
+    "end": 9.64
+  },
+  {
+    "word": "copywriting",
+    "start": 9.64,
+    "end": 10.28
+  },
+  {
+    "word": "with",
+    "start": 10.28,
+    "end": 10.58
+  },
+  {
+    "word": "prompt",
+    "start": 10.58,
+    "end": 10.86
+  },
+  {
+    "word": "templates.",
+    "start": 10.86,
+    "end": 11.44
+  },
+  {
+    "word": "Research",
+    "start": 12.04,
+    "end": 12.34
+  },
+  {
+    "word": "summaries",
+    "start": 12.34,
+    "end": 12.84
+  },
+  {
+    "word": "with",
+    "start": 12.84,
+    "end": 13.02
+  },
+  {
+    "word": "language",
+    "start": 13.02,
+    "end": 13.34
+  },
+  {
+    "word": "models.",
+    "start": 13.34,
+    "end": 13.78
+  },
+  {
+    "word": "Repetitive",
+    "start": 14.28,
+    "end": 14.7
+  },
+  {
+    "word": "design",
+    "start": 14.7,
+    "end": 15.02
+  },
+  {
+    "word": "tasks",
+    "start": 15.02,
+    "end": 15.34
+  },
+  {
+    "word": "with",
+    "start": 15.34,
+    "end": 15.68
+  },
+  {
+    "word": "generation",
+    "start": 15.68,
+    "end": 16.04
+  },
+  {
+    "word": "tools.",
+    "start": 16.04,
+    "end": 16.6
+  },
+  {
+    "word": "And",
+    "start": 17.0,
+    "end": 17.14
+  },
+  {
+    "word": "admin",
+    "start": 17.14,
+    "end": 17.52
+  },
+  {
+    "word": "scheduling",
+    "start": 17.52,
+    "end": 18.14
+  },
+  {
+    "word": "with",
+    "start": 18.14,
+    "end": 18.52
+  },
+  {
+    "word": "AI",
+    "start": 18.52,
+    "end": 18.78
+  },
+  {
+    "word": "assistance.",
+    "start": 18.78,
+    "end": 19.3
+  },
+  {
+    "word": "If",
+    "start": 19.98,
+    "end": 20.16
+  },
+  {
+    "word": "your",
+    "start": 20.16,
+    "end": 20.3
+  },
+  {
+    "word": "work",
+    "start": 20.3,
+    "end": 20.62
+  },
+  {
+    "word": "is",
+    "start": 20.62,
+    "end": 20.8
+  },
+  {
+    "word": "predictable,",
+    "start": 20.8,
+    "end": 21.26
+  },
+  {
+    "word": "it",
+    "start": 21.64,
+    "end": 21.74
+  },
+  {
+    "word": "is",
+    "start": 21.74,
+    "end": 21.88
+  },
+  {
+    "word": "automatable.",
+    "start": 21.88,
+    "end": 22.56
+  },
+  {
+    "word": "The",
+    "start": 23.02,
+    "end": 23.1
+  },
+  {
+    "word": "move",
+    "start": 23.1,
+    "end": 23.36
+  },
+  {
+    "word": "is",
+    "start": 23.36,
+    "end": 23.56
+  },
+  {
+    "word": "not",
+    "start": 23.56,
+    "end": 23.76
+  },
+  {
+    "word": "panic.",
+    "start": 23.76,
+    "end": 24.18
+  },
+  {
+    "word": "The",
+    "start": 24.52,
+    "end": 24.6
+  },
+  {
+    "word": "move",
+    "start": 24.6,
+    "end": 24.88
+  },
+  {
+    "word": "is",
+    "start": 24.88,
+    "end": 25.06
+  },
+  {
+    "word": "adaptation.",
+    "start": 25.06,
+    "end": 25.7
+  },
+  {
+    "word": "Learn",
+    "start": 26.38,
+    "end": 26.52
+  },
+  {
+    "word": "to",
+    "start": 26.52,
+    "end": 26.7
+  },
+  {
+    "word": "operate",
+    "start": 26.7,
+    "end": 27.1
+  },
+  {
+    "word": "the",
+    "start": 27.1,
+    "end": 27.28
+  },
+  {
+    "word": "tools.",
+    "start": 27.28,
+    "end": 27.68
+  },
+  {
+    "word": "Not",
+    "start": 27.94,
+    "end": 28.1
+  },
+  {
+    "word": "compete",
+    "start": 28.1,
+    "end": 28.44
+  },
+  {
+    "word": "against",
+    "start": 28.44,
+    "end": 28.82
+  },
+  {
+    "word": "them.",
+    "start": 28.82,
+    "end": 29.08
+  },
+  {
+    "word": "Follow",
+    "start": 29.08,
+    "end": 29.68
+  },
+  {
+    "word": "for",
+    "start": 29.68,
+    "end": 29.9
+  },
+  {
+    "word": "practical",
+    "start": 29.9,
+    "end": 30.32
+  },
+  {
+    "word": "AI",
+    "start": 30.32,
+    "end": 30.6
+  },
+  {
+    "word": "workflows",
+    "start": 30.6,
+    "end": 31.04
+  },
+  {
+    "word": "you",
+    "start": 31.04,
+    "end": 31.36
+  },
+  {
+    "word": "can",
+    "start": 31.36,
+    "end": 31.5
+  },
+  {
+    "word": "use",
+    "start": 31.5,
+    "end": 31.7
+  },
+  {
+    "word": "this",
+    "start": 31.7,
+    "end": 31.96
+  },
+  {
+    "word": "week.",
+    "start": 31.96,
+    "end": 32.22
+  }
+]

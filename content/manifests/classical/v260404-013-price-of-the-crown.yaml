@@ -1,0 +1,30 @@
+# Classical painting format manifest — Format #2 — ds-019
+# Run with: python3 -m pipeline.run_classical_format --manifest content/manifests/classical/v260404-013-price-of-the-crown.yaml
+# Theme: The Price of the Crown — Alexander, Caesar, sacrifice, ambition's cost
+
+video_id: v260404-013-price-of-the-crown
+script_path: content/scripts/v260404-013-price-of-the-crown.txt
+format: classical_painting
+theme: sacrifice                # drives Met/Artvee art search — battle, sacrifice, power, death
+art_source: both                # met + artvee for maximum selection
+art_count: 90                   # 90 images × 0.5s = 45s (matches 45s script)
+
+# Fish Audio S2 — deepest authoritative male voice
+voice_reference_id: ""          # uses FISH_AUDIO_REFERENCE_ID env or pipeline default (fe0b21aebda94c06846762e5d0e9daa9)
+tts_speed: 1.25                 # 1.25x per new pipeline spec — board-requested speed update
+
+# 3–5 word text fragments burned on screen at key timestamps
+# Chosen for maximum psychological impact — knife-twist moments
+text_fragments:
+  - time: 1.0
+    text: "The crown always wins."
+  - time: 8.5
+    text: "It doesn't stop."
+  - time: 19.0
+    text: "The crown takes everyone."
+  - time: 28.5
+    text: "Even the greatest stop."
+  - time: 36.5
+    text: "To the strongest."
+  - time: 43.5
+    text: "Fame is forgetfulness."

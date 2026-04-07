@@ -1,0 +1,15 @@
+video_id: v260401-007-silence-negotiation
+script_path: content/scripts/v260401-007-silence-negotiation.txt
+hook_id: tik16-07-silence-negotiation
+research_ids: [5, 11, 18]
+format: unspoken_rule_reveal
+visual_style: dark_cinematic
+voice_style: authoritative_calm
+target_duration_sec: 45
+voice_id: EXAVITQu4vr4xnSDxMaL
+visual_prompts:
+  - "9:16 vertical negotiation table where one executive stays silent while counterpart grows visibly uneasy, dark cinematic lighting"
+  - "close-up of deliberate pause after an offer, subtle facial control and tension in the room, noir corporate aesthetic"
+  - "operator labeling emotion during deal talk while keeping neutral posture, tactical empathy visualized in moody contrast"
+  - "anchoring moment with first number appearing on glass board as others react, high-stakes boardroom atmosphere"
+  - "final shot of calm negotiator holding silence as others speak first, dominance through restraint, dark premium palette"

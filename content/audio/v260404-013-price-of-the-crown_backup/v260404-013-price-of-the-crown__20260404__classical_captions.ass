@@ -1,0 +1,68 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,72,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,60,60,380,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.24,Default,,0,0,0,,Alecendr the Great conquered
+Dialogue: 0,0:00:02.24,0:00:03.74,Default,,0,0,0,,the known world by
+Dialogue: 0,0:00:03.74,0:00:05.54,Default,,0,0,0,,Soty and died alone
+Dialogue: 0,0:00:05.54,0:00:07.78,Default,,0,0,0,,in Babylon, and his
+Dialogue: 0,0:00:07.78,0:00:09.38,Default,,0,0,0,,last words tell you
+Dialogue: 0,0:00:09.38,0:00:10.88,Default,,0,0,0,,exactly what it cost.
+Dialogue: 0,0:00:11.62,0:00:13.00,Default,,0,0,0,,At Molten, he jumped
+Dialogue: 0,0:00:13.00,0:00:14.42,Default,,0,0,0,,over his own army's
+Dialogue: 0,0:00:14.42,0:00:15.64,Default,,0,0,0,,walls and took an
+Dialogue: 0,0:00:15.64,0:00:16.68,Default,,0,0,0,,arrow through the lung
+Dialogue: 0,0:00:16.68,0:00:18.82,Default,,0,0,0,,alone. He kept conquering
+Dialogue: 0,0:00:18.82,0:00:20.26,Default,,0,0,0,,anyway, that is not
+Dialogue: 0,0:00:20.26,0:00:21.60,Default,,0,0,0,,bravery, that is the
+Dialogue: 0,0:00:21.60,0:00:23.82,Default,,0,0,0,,disease. His best friend
+Dialogue: 0,0:00:23.82,0:00:24.96,Default,,0,0,0,,he fasted the undied
+Dialogue: 0,0:00:24.96,0:00:27.26,Default,,0,0,0,,of fever. Alexander didn't
+Dialogue: 0,0:00:27.26,0:00:28.56,Default,,0,0,0,,eat for days, he
+Dialogue: 0,0:00:28.56,0:00:29.76,Default,,0,0,0,,spent a billion dollars
+Dialogue: 0,0:00:29.76,0:00:31.30,Default,,0,0,0,,on the funeral. Then
+Dialogue: 0,0:00:31.30,0:00:33.00,Default,,0,0,0,,Alexander himself was dead
+Dialogue: 0,0:00:33.00,0:00:34.72,Default,,0,0,0,,within eight months, the
+Dialogue: 0,0:00:34.72,0:00:35.96,Default,,0,0,0,,crown doesn't just take
+Dialogue: 0,0:00:35.96,0:00:37.08,Default,,0,0,0,,your time, it takes
+Dialogue: 0,0:00:37.08,0:00:39.06,Default,,0,0,0,,everyone you love. Julius
+Dialogue: 0,0:00:39.06,0:00:40.34,Default,,0,0,0,,Caesar stood in front
+Dialogue: 0,0:00:40.34,0:00:41.32,Default,,0,0,0,,of a statue of
+Dialogue: 0,0:00:41.32,0:00:43.30,Default,,0,0,0,,Alexander and wept. At
+Dialogue: 0,0:00:43.30,0:00:44.80,Default,,0,0,0,,31 he felt he'd
+Dialogue: 0,0:00:44.80,0:00:46.82,Default,,0,0,0,,accomplished nothing, that hunger,
+Dialogue: 0,0:00:47.04,0:00:48.80,Default,,0,0,0,,the comparison, it's the
+Dialogue: 0,0:00:48.80,0:00:50.34,Default,,0,0,0,,engine, it's also the
+Dialogue: 0,0:00:50.34,0:00:52.58,Default,,0,0,0,,prison. When Alexander's men
+Dialogue: 0,0:00:52.58,0:00:54.08,Default,,0,0,0,,finally refused to march
+Dialogue: 0,0:00:54.08,0:00:55.50,Default,,0,0,0,,further, he sulked in
+Dialogue: 0,0:00:55.50,0:00:56.44,Default,,0,0,0,,his tent for three
+Dialogue: 0,0:00:56.44,0:00:58.32,Default,,0,0,0,,days. The man who
+Dialogue: 0,0:00:58.32,0:00:59.38,Default,,0,0,0,,never lost a battle
+Dialogue: 0,0:00:59.38,0:01:00.80,Default,,0,0,0,,lost control of his
+Dialogue: 0,0:01:00.80,0:01:02.04,Default,,0,0,0,,own army, even the
+Dialogue: 0,0:01:02.04,0:01:03.14,Default,,0,0,0,,greatest hit a wall
+Dialogue: 0,0:01:03.14,0:01:04.38,Default,,0,0,0,,they cannot break through.
+Dialogue: 0,0:01:04.90,0:01:06.74,Default,,0,0,0,,On his deathbed, asked
+Dialogue: 0,0:01:06.74,0:01:08.06,Default,,0,0,0,,who would inherit his
+Dialogue: 0,0:01:08.06,0:01:09.86,Default,,0,0,0,,empire, Alexander said three
+Dialogue: 0,0:01:09.86,0:01:11.14,Default,,0,0,0,,words to the strongest.
+Dialogue: 0,0:01:11.82,0:01:13.66,Default,,0,0,0,,His generals immediately carved
+Dialogue: 0,0:01:13.66,0:01:15.12,Default,,0,0,0,,everything he built into
+Dialogue: 0,0:01:15.12,0:01:17.50,Default,,0,0,0,,warring kingdoms. It lasted
+Dialogue: 0,0:01:17.50,0:01:19.76,Default,,0,0,0,,13 years, Marcus Aurelius
+Dialogue: 0,0:01:19.76,0:01:21.28,Default,,0,0,0,,wrote it centuries later,
+Dialogue: 0,0:01:21.56,0:01:22.66,Default,,0,0,0,,fame after death is
+Dialogue: 0,0:01:22.66,0:01:24.44,Default,,0,0,0,,forgetfulness, the crown always
+Dialogue: 0,0:01:24.44,0:01:25.98,Default,,0,0,0,,gets paid. The only
+Dialogue: 0,0:01:25.98,0:01:27.12,Default,,0,0,0,,question is what you're
+Dialogue: 0,0:01:27.12,0:01:27.94,Default,,0,0,0,,willing to spend.

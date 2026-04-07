@@ -1,0 +1,392 @@
+[
+  {
+    "word": "This",
+    "start": 0.0,
+    "end": 0.2
+  },
+  {
+    "word": "is",
+    "start": 0.2,
+    "end": 0.32
+  },
+  {
+    "word": "my",
+    "start": 0.32,
+    "end": 0.48
+  },
+  {
+    "word": "zero",
+    "start": 0.48,
+    "end": 0.8
+  },
+  {
+    "word": "dollar",
+    "start": 0.8,
+    "end": 1.2
+  },
+  {
+    "word": "AI",
+    "start": 1.2,
+    "end": 1.5
+  },
+  {
+    "word": "stack",
+    "start": 1.5,
+    "end": 1.94
+  },
+  {
+    "word": "that",
+    "start": 1.94,
+    "end": 2.2
+  },
+  {
+    "word": "replaced",
+    "start": 2.2,
+    "end": 2.44
+  },
+  {
+    "word": "thousands",
+    "start": 2.44,
+    "end": 2.98
+  },
+  {
+    "word": "in",
+    "start": 2.98,
+    "end": 3.22
+  },
+  {
+    "word": "monthly",
+    "start": 3.22,
+    "end": 3.52
+  },
+  {
+    "word": "overhead.",
+    "start": 3.52,
+    "end": 4.08
+  },
+  {
+    "word": "For",
+    "start": 4.58,
+    "end": 4.7
+  },
+  {
+    "word": "writing",
+    "start": 4.7,
+    "end": 5.0
+  },
+  {
+    "word": "and",
+    "start": 5.0,
+    "end": 5.18
+  },
+  {
+    "word": "planning,",
+    "start": 5.18,
+    "end": 5.5
+  },
+  {
+    "word": "I",
+    "start": 5.76,
+    "end": 5.76
+  },
+  {
+    "word": "use",
+    "start": 5.76,
+    "end": 5.9
+  },
+  {
+    "word": "chat",
+    "start": 5.9,
+    "end": 6.2
+  },
+  {
+    "word": "GPT,",
+    "start": 6.2,
+    "end": 6.78
+  },
+  {
+    "word": "for",
+    "start": 7.22,
+    "end": 7.32
+  },
+  {
+    "word": "automations",
+    "start": 7.32,
+    "end": 7.88
+  },
+  {
+    "word": "I",
+    "start": 7.88,
+    "end": 8.12
+  },
+  {
+    "word": "use",
+    "start": 8.12,
+    "end": 8.34
+  },
+  {
+    "word": "make,",
+    "start": 8.34,
+    "end": 8.54
+  },
+  {
+    "word": "for",
+    "start": 8.88,
+    "end": 8.98
+  },
+  {
+    "word": "voice",
+    "start": 8.98,
+    "end": 9.2
+  },
+  {
+    "word": "and",
+    "start": 9.2,
+    "end": 9.38
+  },
+  {
+    "word": "presentation,",
+    "start": 9.38,
+    "end": 9.92
+  },
+  {
+    "word": "I",
+    "start": 10.28,
+    "end": 10.34
+  },
+  {
+    "word": "use",
+    "start": 10.34,
+    "end": 10.54
+  },
+  {
+    "word": "11",
+    "start": 10.54,
+    "end": 10.88
+  },
+  {
+    "word": "labs",
+    "start": 10.88,
+    "end": 11.16
+  },
+  {
+    "word": "and",
+    "start": 11.16,
+    "end": 11.42
+  },
+  {
+    "word": "cap",
+    "start": 11.42,
+    "end": 11.66
+  },
+  {
+    "word": "cut.",
+    "start": 11.66,
+    "end": 11.86
+  },
+  {
+    "word": "For",
+    "start": 12.48,
+    "end": 12.6
+  },
+  {
+    "word": "visuals,",
+    "start": 12.6,
+    "end": 13.02
+  },
+  {
+    "word": "I",
+    "start": 13.24,
+    "end": 13.3
+  },
+  {
+    "word": "combine",
+    "start": 13.3,
+    "end": 13.56
+  },
+  {
+    "word": "AI",
+    "start": 13.56,
+    "end": 13.92
+  },
+  {
+    "word": "images",
+    "start": 13.92,
+    "end": 14.36
+  },
+  {
+    "word": "and",
+    "start": 14.36,
+    "end": 14.6
+  },
+  {
+    "word": "stock",
+    "start": 14.6,
+    "end": 14.86
+  },
+  {
+    "word": "clips.",
+    "start": 14.86,
+    "end": 15.12
+  },
+  {
+    "word": "This",
+    "start": 15.7,
+    "end": 15.9
+  },
+  {
+    "word": "stack",
+    "start": 15.9,
+    "end": 16.14
+  },
+  {
+    "word": "handles",
+    "start": 16.14,
+    "end": 16.48
+  },
+  {
+    "word": "research,",
+    "start": 16.48,
+    "end": 16.96
+  },
+  {
+    "word": "scripting,",
+    "start": 17.3,
+    "end": 17.66
+  },
+  {
+    "word": "production,",
+    "start": 17.76,
+    "end": 18.06
+  },
+  {
+    "word": "and",
+    "start": 18.24,
+    "end": 18.3
+  },
+  {
+    "word": "publishing.",
+    "start": 18.3,
+    "end": 18.7
+  },
+  {
+    "word": "If",
+    "start": 19.36,
+    "end": 19.54
+  },
+  {
+    "word": "you",
+    "start": 19.54,
+    "end": 19.62
+  },
+  {
+    "word": "are",
+    "start": 19.62,
+    "end": 19.72
+  },
+  {
+    "word": "building",
+    "start": 19.72,
+    "end": 20.02
+  },
+  {
+    "word": "solo,",
+    "start": 20.02,
+    "end": 20.46
+  },
+  {
+    "word": "this",
+    "start": 20.86,
+    "end": 21.04
+  },
+  {
+    "word": "is",
+    "start": 21.04,
+    "end": 21.18
+  },
+  {
+    "word": "how",
+    "start": 21.18,
+    "end": 21.32
+  },
+  {
+    "word": "you",
+    "start": 21.32,
+    "end": 21.46
+  },
+  {
+    "word": "scale",
+    "start": 21.46,
+    "end": 21.76
+  },
+  {
+    "word": "output",
+    "start": 21.76,
+    "end": 22.24
+  },
+  {
+    "word": "without",
+    "start": 22.24,
+    "end": 22.64
+  },
+  {
+    "word": "scaling",
+    "start": 22.64,
+    "end": 23.1
+  },
+  {
+    "word": "payroll.",
+    "start": 23.1,
+    "end": 23.52
+  },
+  {
+    "word": "Comment",
+    "start": 24.12,
+    "end": 24.42
+  },
+  {
+    "word": "stack",
+    "start": 24.42,
+    "end": 24.84
+  },
+  {
+    "word": "and",
+    "start": 24.84,
+    "end": 25.18
+  },
+  {
+    "word": "I",
+    "start": 25.18,
+    "end": 25.32
+  },
+  {
+    "word": "will",
+    "start": 25.32,
+    "end": 25.44
+  },
+  {
+    "word": "share",
+    "start": 25.44,
+    "end": 25.68
+  },
+  {
+    "word": "the",
+    "start": 25.68,
+    "end": 25.86
+  },
+  {
+    "word": "full",
+    "start": 25.86,
+    "end": 26.08
+  },
+  {
+    "word": "setup",
+    "start": 26.08,
+    "end": 26.4
+  },
+  {
+    "word": "template.",
+    "start": 26.4,
+    "end": 26.84
+  }
+]

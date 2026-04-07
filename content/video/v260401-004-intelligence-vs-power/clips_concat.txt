@@ -1,0 +1,5 @@
+file '/Users/a1/Projects/TIKTOK/content/visuals/v260401-004-intelligence-vs-power/clip-01.mp4'
+file '/Users/a1/Projects/TIKTOK/content/visuals/v260401-004-intelligence-vs-power/clip-02.mp4'
+file '/Users/a1/Projects/TIKTOK/content/visuals/v260401-004-intelligence-vs-power/clip-03.mp4'
+file '/Users/a1/Projects/TIKTOK/content/visuals/v260401-004-intelligence-vs-power/clip-04.mp4'
+file '/Users/a1/Projects/TIKTOK/content/visuals/v260401-004-intelligence-vs-power/clip-05.mp4'

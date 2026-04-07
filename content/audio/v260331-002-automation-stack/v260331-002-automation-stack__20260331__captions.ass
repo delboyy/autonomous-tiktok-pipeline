@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,72,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,10,10,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.80,Default,,0,0,0,,This is my zero
+Dialogue: 0,0:00:00.80,0:00:02.20,Default,,0,0,0,,dollar AI stack that
+Dialogue: 0,0:00:02.20,0:00:03.52,Default,,0,0,0,,replaced thousands in monthly
+Dialogue: 0,0:00:03.52,0:00:05.18,Default,,0,0,0,,overhead. For writing and
+Dialogue: 0,0:00:05.18,0:00:06.20,Default,,0,0,0,,planning, I use chat
+Dialogue: 0,0:00:06.20,0:00:08.12,Default,,0,0,0,,GPT, for automations I
+Dialogue: 0,0:00:08.12,0:00:09.20,Default,,0,0,0,,use make, for voice
+Dialogue: 0,0:00:09.20,0:00:10.54,Default,,0,0,0,,and presentation, I use
+Dialogue: 0,0:00:10.54,0:00:11.66,Default,,0,0,0,,11 labs and cap
+Dialogue: 0,0:00:11.66,0:00:13.30,Default,,0,0,0,,cut. For visuals, I
+Dialogue: 0,0:00:13.30,0:00:14.60,Default,,0,0,0,,combine AI images and
+Dialogue: 0,0:00:14.60,0:00:16.14,Default,,0,0,0,,stock clips. This stack
+Dialogue: 0,0:00:16.14,0:00:18.06,Default,,0,0,0,,handles research, scripting, production,
+Dialogue: 0,0:00:18.24,0:00:19.62,Default,,0,0,0,,and publishing. If you
+Dialogue: 0,0:00:19.62,0:00:21.04,Default,,0,0,0,,are building solo, this
+Dialogue: 0,0:00:21.04,0:00:21.76,Default,,0,0,0,,is how you scale
+Dialogue: 0,0:00:21.76,0:00:23.52,Default,,0,0,0,,output without scaling payroll.
+Dialogue: 0,0:00:24.12,0:00:25.32,Default,,0,0,0,,Comment stack and I
+Dialogue: 0,0:00:25.32,0:00:26.08,Default,,0,0,0,,will share the full
+Dialogue: 0,0:00:26.08,0:00:26.84,Default,,0,0,0,,setup template.

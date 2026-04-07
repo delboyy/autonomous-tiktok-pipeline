@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,72,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,10,10,380,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.06,Default,,0,0,0,,The reason high performers
+Dialogue: 0,0:00:01.06,0:00:02.70,Default,,0,0,0,,never explain themselves, and
+Dialogue: 0,0:00:02.70,0:00:03.54,Default,,0,0,0,,why your need to
+Dialogue: 0,0:00:03.54,0:00:04.68,Default,,0,0,0,,explain everything is the
+Dialogue: 0,0:00:04.68,0:00:05.50,Default,,0,0,0,,thing costing you the
+Dialogue: 0,0:00:05.50,0:00:07.24,Default,,0,0,0,,most respect. Over -explaining
+Dialogue: 0,0:00:07.24,0:00:09.04,Default,,0,0,0,,feels honest. Socially, it
+Dialogue: 0,0:00:09.04,0:00:09.76,Default,,0,0,0,,reads like you are
+Dialogue: 0,0:00:09.76,0:00:10.76,Default,,0,0,0,,asking to be believed.
+Dialogue: 0,0:00:11.22,0:00:12.78,Default,,0,0,0,,Power works differently. High
+Dialogue: 0,0:00:12.78,0:00:14.10,Default,,0,0,0,,status people state, then
+Dialogue: 0,0:00:14.10,0:00:16.16,Default,,0,0,0,,stop. Silence signals certainty.
+Dialogue: 0,0:00:16.64,0:00:17.82,Default,,0,0,0,,Research on competence signaling
+Dialogue: 0,0:00:17.82,0:00:19.48,Default,,0,0,0,,shows why. Direct self
+Dialogue: 0,0:00:19.48,0:00:20.74,Default,,0,0,0,,-promotion triggers a likability
+Dialogue: 0,0:00:20.74,0:00:21.82,Default,,0,0,0,,tax. The more you
+Dialogue: 0,0:00:21.82,0:00:22.92,Default,,0,0,0,,sell yourself, the less
+Dialogue: 0,0:00:22.92,0:00:24.18,Default,,0,0,0,,powerful you look. Then
+Dialogue: 0,0:00:24.18,0:00:24.80,Default,,0,0,0,,there is the principle
+Dialogue: 0,0:00:24.80,0:00:26.02,Default,,0,0,0,,of least interest. The
+Dialogue: 0,0:00:26.02,0:00:26.84,Default,,0,0,0,,side that needs approval
+Dialogue: 0,0:00:26.84,0:00:28.20,Default,,0,0,0,,less has more leverage.
+Dialogue: 0,0:00:28.20,0:00:29.90,Default,,0,0,0,,Every extra sentence leaks
+Dialogue: 0,0:00:29.90,0:00:31.38,Default,,0,0,0,,need. Every clean pause
+Dialogue: 0,0:00:31.38,0:00:33.04,Default,,0,0,0,,protects status. New rule
+Dialogue: 0,0:00:33.04,0:00:34.32,Default,,0,0,0,,for high stakes conversations.
+Dialogue: 0,0:00:34.80,0:00:36.32,Default,,0,0,0,,Answer once briefly. Then
+Dialogue: 0,0:00:36.32,0:00:37.16,Default,,0,0,0,,let the silence do
+Dialogue: 0,0:00:37.16,0:00:38.12,Default,,0,0,0,,the ranking. If they
+Dialogue: 0,0:00:38.12,0:00:39.00,Default,,0,0,0,,need more, they will
+Dialogue: 0,0:00:39.00,0:00:39.34,Default,,0,0,0,,ask.

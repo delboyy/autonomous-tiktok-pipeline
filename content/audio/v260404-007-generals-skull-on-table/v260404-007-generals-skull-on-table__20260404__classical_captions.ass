@@ -1,0 +1,52 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,4,80,60,960,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.38,Default,,0,0,0,,The greatest generals in
+Dialogue: 0,0:00:01.38,0:00:02.82,Default,,0,0,0,,history kept a skull
+Dialogue: 0,0:00:02.82,0:00:04.30,Default,,0,0,0,,on their desk, not
+Dialogue: 0,0:00:04.30,0:00:05.88,Default,,0,0,0,,as a decoration, as
+Dialogue: 0,0:00:05.88,0:00:07.60,Default,,0,0,0,,a weapon. Alexander the
+Dialogue: 0,0:00:07.60,0:00:09.50,Default,,0,0,0,,Great, Senica, they both
+Dialogue: 0,0:00:09.50,0:00:10.90,Default,,0,0,0,,understood, when you truly
+Dialogue: 0,0:00:10.90,0:00:11.92,Default,,0,0,0,,accept that you will
+Dialogue: 0,0:00:11.92,0:00:13.44,Default,,0,0,0,,die, your tolerance for
+Dialogue: 0,0:00:13.44,0:00:15.60,Default,,0,0,0,,wasted time collapses, petty
+Dialogue: 0,0:00:15.60,0:00:18.24,Default,,0,0,0,,politics, pointless delays, comfort.
+Dialogue: 0,0:00:18.78,0:00:19.70,Default,,0,0,0,,All of it becomes
+Dialogue: 0,0:00:19.70,0:00:21.54,Default,,0,0,0,,unbearable. The Romans called
+Dialogue: 0,0:00:21.54,0:00:23.66,Default,,0,0,0,,it Memento Mori. Remember
+Dialogue: 0,0:00:23.66,0:00:24.96,Default,,0,0,0,,you will die. It
+Dialogue: 0,0:00:24.96,0:00:26.44,Default,,0,0,0,,was not philosophy. It
+Dialogue: 0,0:00:26.44,0:00:27.68,Default,,0,0,0,,was a tactical edge.
+Dialogue: 0,0:00:28.16,0:00:29.28,Default,,0,0,0,,Generals used it before
+Dialogue: 0,0:00:29.28,0:00:31.10,Default,,0,0,0,,battle. Empires used it
+Dialogue: 0,0:00:31.10,0:00:32.20,Default,,0,0,0,,on the throne. The
+Dialogue: 0,0:00:32.20,0:00:33.86,Default,,0,0,0,,men history remembers were
+Dialogue: 0,0:00:33.86,0:00:34.84,Default,,0,0,0,,not the most talented.
+Dialogue: 0,0:00:35.30,0:00:35.92,Default,,0,0,0,,They were the most
+Dialogue: 0,0:00:35.92,0:00:37.42,Default,,0,0,0,,urgent. They felt the
+Dialogue: 0,0:00:37.42,0:00:38.50,Default,,0,0,0,,clock. They let it
+Dialogue: 0,0:00:38.50,0:00:39.76,Default,,0,0,0,,drive them. They never
+Dialogue: 0,0:00:39.76,0:00:41.18,Default,,0,0,0,,let comfort convince them
+Dialogue: 0,0:00:41.18,0:00:42.04,Default,,0,0,0,,there was more time.
+Dialogue: 0,0:00:42.42,0:00:43.20,Default,,0,0,0,,The skull on the
+Dialogue: 0,0:00:43.20,0:00:44.34,Default,,0,0,0,,table is the only
+Dialogue: 0,0:00:44.34,0:00:45.54,Default,,0,0,0,,honest advisor in the
+Dialogue: 0,0:00:45.54,0:00:46.90,Default,,0,0,0,,room. It doesn't flatter
+Dialogue: 0,0:00:46.90,0:00:48.06,Default,,0,0,0,,you. It doesn't tell
+Dialogue: 0,0:00:48.06,0:00:48.80,Default,,0,0,0,,you there is time
+Dialogue: 0,0:00:48.80,0:00:50.18,Default,,0,0,0,,later. It just tells
+Dialogue: 0,0:00:50.18,0:00:51.58,Default,,0,0,0,,you the truth. Urgency
+Dialogue: 0,0:00:51.58,0:00:53.34,Default,,0,0,0,,is not anxiety. It
+Dialogue: 0,0:00:53.34,0:00:54.86,Default,,0,0,0,,is clarity. Put the
+Dialogue: 0,0:00:54.86,0:00:55.94,Default,,0,0,0,,skull on your table.

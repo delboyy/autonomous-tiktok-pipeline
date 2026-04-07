@@ -1,0 +1,52 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,72,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,60,60,380,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.78,Default,,0,0,0,,The greatest generals in
+Dialogue: 0,0:00:01.78,0:00:03.46,Default,,0,0,0,,history kept a skull
+Dialogue: 0,0:00:03.46,0:00:05.12,Default,,0,0,0,,on their disk, not
+Dialogue: 0,0:00:05.12,0:00:07.02,Default,,0,0,0,,as a decoration, as
+Dialogue: 0,0:00:07.02,0:00:09.06,Default,,0,0,0,,a weapon. Alexander the
+Dialogue: 0,0:00:09.06,0:00:11.24,Default,,0,0,0,,Great, Seneca, they both
+Dialogue: 0,0:00:11.24,0:00:13.26,Default,,0,0,0,,understood, when you truly
+Dialogue: 0,0:00:13.26,0:00:14.52,Default,,0,0,0,,accept that you will
+Dialogue: 0,0:00:14.52,0:00:16.30,Default,,0,0,0,,die, your tolerance for
+Dialogue: 0,0:00:16.30,0:00:18.54,Default,,0,0,0,,wasted time collapses, petty
+Dialogue: 0,0:00:18.54,0:00:21.82,Default,,0,0,0,,politics, pointless delays, comfort,
+Dialogue: 0,0:00:22.32,0:00:23.48,Default,,0,0,0,,all of it becomes
+Dialogue: 0,0:00:23.48,0:00:25.88,Default,,0,0,0,,unbearable. The Romans called
+Dialogue: 0,0:00:25.88,0:00:28.00,Default,,0,0,0,,it Momentumori, remember you
+Dialogue: 0,0:00:28.00,0:00:29.36,Default,,0,0,0,,will die. It was
+Dialogue: 0,0:00:29.36,0:00:30.92,Default,,0,0,0,,not philosophy, it was
+Dialogue: 0,0:00:30.92,0:00:33.02,Default,,0,0,0,,a tactical age, generals
+Dialogue: 0,0:00:33.02,0:00:34.44,Default,,0,0,0,,used it before battle,
+Dialogue: 0,0:00:35.00,0:00:36.14,Default,,0,0,0,,Emperor used it on
+Dialogue: 0,0:00:36.14,0:00:37.54,Default,,0,0,0,,the throne. The main
+Dialogue: 0,0:00:37.54,0:00:39.18,Default,,0,0,0,,history remembers were not
+Dialogue: 0,0:00:39.18,0:00:40.92,Default,,0,0,0,,the most talented, they
+Dialogue: 0,0:00:40.92,0:00:42.02,Default,,0,0,0,,were the most urgent.
+Dialogue: 0,0:00:42.58,0:00:43.64,Default,,0,0,0,,They felt the clock,
+Dialogue: 0,0:00:44.14,0:00:44.98,Default,,0,0,0,,they let it drive
+Dialogue: 0,0:00:44.98,0:00:46.46,Default,,0,0,0,,them, they never let
+Dialogue: 0,0:00:46.46,0:00:48.04,Default,,0,0,0,,comfort convince them there
+Dialogue: 0,0:00:48.04,0:00:49.98,Default,,0,0,0,,was more time. The
+Dialogue: 0,0:00:49.98,0:00:51.10,Default,,0,0,0,,skull on the table
+Dialogue: 0,0:00:51.10,0:00:52.52,Default,,0,0,0,,is the only honest
+Dialogue: 0,0:00:52.52,0:00:53.84,Default,,0,0,0,,advisor in the room,
+Dialogue: 0,0:00:54.32,0:00:55.46,Default,,0,0,0,,it doesn't flatter you,
+Dialogue: 0,0:00:55.64,0:00:56.54,Default,,0,0,0,,it doesn't tell you
+Dialogue: 0,0:00:56.54,0:00:57.60,Default,,0,0,0,,there is time later,
+Dialogue: 0,0:00:58.16,0:00:59.06,Default,,0,0,0,,it just tells you
+Dialogue: 0,0:00:59.06,0:01:00.96,Default,,0,0,0,,the truth, urgency is
+Dialogue: 0,0:01:00.96,0:01:02.64,Default,,0,0,0,,not anxiety, it is
+Dialogue: 0,0:01:02.64,0:01:04.50,Default,,0,0,0,,clarity. Put the skull
+Dialogue: 0,0:01:04.50,0:01:05.36,Default,,0,0,0,,on your table.

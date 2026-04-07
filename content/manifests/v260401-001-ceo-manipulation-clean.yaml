@@ -1,0 +1,15 @@
+video_id: v260401-001-ceo-manipulation
+script_path: content/scripts/v260401-001-ceo-manipulation-clean.txt
+hook_id: tik16-01-ceo-manipulation
+research_ids: [2, 13, 16]
+format: forbidden_knowledge_reveal
+visual_style: dark_cinematic
+voice_style: authoritative_calm
+target_duration_sec: 45
+voice_id: EXAVITQu4vr4xnSDxMaL
+visual_prompts:
+  - "9:16 cinematic boardroom at night, CEO silhouette at head of table, deep shadows, cold rim light, tense atmosphere"
+  - "close-up of executive hand reframing a chart on glass wall, dramatic contrast lighting, noir office aesthetic, vertical composition"
+  - "split-face portrait, one side warm smile and one side hard expression, fox and lion symbolism, dark cinematic texture"
+  - "corporate hallway conversation with subtle power imbalance, one figure calm and still, others leaning in, moody desaturated palette"
+  - "minimalist decision tree floating over city skyline, one path highlighted by red light, high-stakes corporate mood, vertical frame"

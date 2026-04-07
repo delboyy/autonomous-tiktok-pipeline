@@ -1,0 +1,617 @@
+[
+  {
+    "word": "Most",
+    "start": 0.0,
+    "end": 0.26
+  },
+  {
+    "word": "people",
+    "start": 0.26,
+    "end": 0.66
+  },
+  {
+    "word": "read",
+    "start": 0.66,
+    "end": 0.94
+  },
+  {
+    "word": "body",
+    "start": 0.94,
+    "end": 1.26
+  },
+  {
+    "word": "language",
+    "start": 1.26,
+    "end": 1.64
+  },
+  {
+    "word": "completely",
+    "start": 1.64,
+    "end": 2.16
+  },
+  {
+    "word": "wrong.",
+    "start": 2.16,
+    "end": 2.62
+  },
+  {
+    "word": "Here",
+    "start": 3.06,
+    "end": 3.24
+  },
+  {
+    "word": "is",
+    "start": 3.24,
+    "end": 3.4
+  },
+  {
+    "word": "what",
+    "start": 3.4,
+    "end": 3.52
+  },
+  {
+    "word": "dominant",
+    "start": 3.52,
+    "end": 3.86
+  },
+  {
+    "word": "people",
+    "start": 3.86,
+    "end": 4.22
+  },
+  {
+    "word": "actually",
+    "start": 4.22,
+    "end": 4.72
+  },
+  {
+    "word": "watch",
+    "start": 4.72,
+    "end": 5.12
+  },
+  {
+    "word": "for,",
+    "start": 5.12,
+    "end": 5.4
+  },
+  {
+    "word": "and",
+    "start": 5.68,
+    "end": 5.9
+  },
+  {
+    "word": "it",
+    "start": 5.9,
+    "end": 6.0
+  },
+  {
+    "word": "is",
+    "start": 6.0,
+    "end": 6.14
+  },
+  {
+    "word": "not",
+    "start": 6.14,
+    "end": 6.36
+  },
+  {
+    "word": "what",
+    "start": 6.36,
+    "end": 6.6
+  },
+  {
+    "word": "you",
+    "start": 6.6,
+    "end": 6.76
+  },
+  {
+    "word": "think.",
+    "start": 6.76,
+    "end": 7.06
+  },
+  {
+    "word": "They",
+    "start": 7.6,
+    "end": 7.7
+  },
+  {
+    "word": "are",
+    "start": 7.7,
+    "end": 7.82
+  },
+  {
+    "word": "not",
+    "start": 7.82,
+    "end": 8.06
+  },
+  {
+    "word": "hunting",
+    "start": 8.06,
+    "end": 8.42
+  },
+  {
+    "word": "for",
+    "start": 8.42,
+    "end": 8.68
+  },
+  {
+    "word": "fake",
+    "start": 8.68,
+    "end": 8.98
+  },
+  {
+    "word": "smiles.",
+    "start": 8.98,
+    "end": 9.44
+  },
+  {
+    "word": "They",
+    "start": 10.1,
+    "end": 10.24
+  },
+  {
+    "word": "are",
+    "start": 10.24,
+    "end": 10.36
+  },
+  {
+    "word": "watching",
+    "start": 10.36,
+    "end": 10.72
+  },
+  {
+    "word": "timing",
+    "start": 10.72,
+    "end": 11.2
+  },
+  {
+    "word": "thresholds",
+    "start": 11.2,
+    "end": 11.98
+  },
+  {
+    "word": "and",
+    "start": 11.98,
+    "end": 12.06
+  },
+  {
+    "word": "stress",
+    "start": 12.06,
+    "end": 12.36
+  },
+  {
+    "word": "leaks.",
+    "start": 12.36,
+    "end": 12.66
+  },
+  {
+    "word": "First,",
+    "start": 13.1,
+    "end": 13.26
+  },
+  {
+    "word": "micro",
+    "start": 13.7,
+    "end": 14.04
+  },
+  {
+    "word": "expressions.",
+    "start": 14.04,
+    "end": 14.66
+  },
+  {
+    "word": "Real",
+    "start": 15.3,
+    "end": 15.62
+  },
+  {
+    "word": "emotion",
+    "start": 15.62,
+    "end": 16.1
+  },
+  {
+    "word": "flashes",
+    "start": 16.1,
+    "end": 16.54
+  },
+  {
+    "word": "for",
+    "start": 16.54,
+    "end": 16.88
+  },
+  {
+    "word": "a",
+    "start": 16.88,
+    "end": 17.0
+  },
+  {
+    "word": "fraction",
+    "start": 17.0,
+    "end": 17.4
+  },
+  {
+    "word": "of",
+    "start": 17.4,
+    "end": 17.58
+  },
+  {
+    "word": "a",
+    "start": 17.58,
+    "end": 17.68
+  },
+  {
+    "word": "second",
+    "start": 17.68,
+    "end": 17.98
+  },
+  {
+    "word": "before",
+    "start": 17.98,
+    "end": 18.3
+  },
+  {
+    "word": "the",
+    "start": 18.3,
+    "end": 18.5
+  },
+  {
+    "word": "social",
+    "start": 18.5,
+    "end": 18.84
+  },
+  {
+    "word": "mask",
+    "start": 18.84,
+    "end": 19.12
+  },
+  {
+    "word": "returns.",
+    "start": 19.12,
+    "end": 19.56
+  },
+  {
+    "word": "Second,",
+    "start": 20.44,
+    "end": 20.7
+  },
+  {
+    "word": "entry",
+    "start": 21.0,
+    "end": 21.3
+  },
+  {
+    "word": "dynamic.",
+    "start": 21.3,
+    "end": 21.76
+  },
+  {
+    "word": "High",
+    "start": 22.12,
+    "end": 22.28
+  },
+  {
+    "word": "status",
+    "start": 22.28,
+    "end": 22.68
+  },
+  {
+    "word": "people",
+    "start": 22.68,
+    "end": 23.08
+  },
+  {
+    "word": "do",
+    "start": 23.08,
+    "end": 23.26
+  },
+  {
+    "word": "not",
+    "start": 23.26,
+    "end": 23.46
+  },
+  {
+    "word": "rush",
+    "start": 23.46,
+    "end": 23.8
+  },
+  {
+    "word": "in.",
+    "start": 23.8,
+    "end": 24.14
+  },
+  {
+    "word": "They",
+    "start": 24.38,
+    "end": 24.5
+  },
+  {
+    "word": "pause",
+    "start": 24.5,
+    "end": 24.76
+  },
+  {
+    "word": "at",
+    "start": 24.76,
+    "end": 24.96
+  },
+  {
+    "word": "the",
+    "start": 24.96,
+    "end": 25.06
+  },
+  {
+    "word": "doorway.",
+    "start": 25.06,
+    "end": 25.38
+  },
+  {
+    "word": "Scan,",
+    "start": 25.82,
+    "end": 26.14
+  },
+  {
+    "word": "then",
+    "start": 26.42,
+    "end": 26.54
+  },
+  {
+    "word": "choose",
+    "start": 26.54,
+    "end": 26.8
+  },
+  {
+    "word": "where",
+    "start": 26.8,
+    "end": 27.06
+  },
+  {
+    "word": "attention",
+    "start": 27.06,
+    "end": 27.48
+  },
+  {
+    "word": "lands.",
+    "start": 27.48,
+    "end": 27.82
+  },
+  {
+    "word": "Third,",
+    "start": 28.339999999999996,
+    "end": 28.7
+  },
+  {
+    "word": "posture",
+    "start": 29.1,
+    "end": 29.44
+  },
+  {
+    "word": "chemistry.",
+    "start": 29.44,
+    "end": 30.02
+  },
+  {
+    "word": "Expansive",
+    "start": 30.5,
+    "end": 31.12
+  },
+  {
+    "word": "posture",
+    "start": 31.12,
+    "end": 31.54
+  },
+  {
+    "word": "can",
+    "start": 31.54,
+    "end": 31.8
+  },
+  {
+    "word": "raise",
+    "start": 31.8,
+    "end": 32.04
+  },
+  {
+    "word": "testosterone",
+    "start": 32.04,
+    "end": 32.76
+  },
+  {
+    "word": "around",
+    "start": 32.76,
+    "end": 33.14
+  },
+  {
+    "word": "20",
+    "start": 33.14,
+    "end": 33.52
+  },
+  {
+    "word": "%",
+    "start": 33.52,
+    "end": 33.86
+  },
+  {
+    "word": "and",
+    "start": 33.86,
+    "end": 34.16
+  },
+  {
+    "word": "lower",
+    "start": 34.16,
+    "end": 34.4
+  },
+  {
+    "word": "cortisol",
+    "start": 34.4,
+    "end": 34.84
+  },
+  {
+    "word": "around",
+    "start": 34.84,
+    "end": 35.3
+  },
+  {
+    "word": "25%,",
+    "start": 35.3,
+    "end": 36.28
+  },
+  {
+    "word": "which",
+    "start": 36.28,
+    "end": 36.84
+  },
+  {
+    "word": "changes",
+    "start": 36.84,
+    "end": 37.24
+  },
+  {
+    "word": "how",
+    "start": 37.24,
+    "end": 37.46
+  },
+  {
+    "word": "your",
+    "start": 37.46,
+    "end": 37.62
+  },
+  {
+    "word": "voice",
+    "start": 37.62,
+    "end": 37.94
+  },
+  {
+    "word": "and",
+    "start": 37.94,
+    "end": 38.2
+  },
+  {
+    "word": "eye",
+    "start": 38.2,
+    "end": 38.44
+  },
+  {
+    "word": "contact",
+    "start": 38.44,
+    "end": 38.86
+  },
+  {
+    "word": "are",
+    "start": 38.86,
+    "end": 39.12
+  },
+  {
+    "word": "perceived.",
+    "start": 39.12,
+    "end": 39.7
+  },
+  {
+    "word": "Stop",
+    "start": 40.62,
+    "end": 40.98
+  },
+  {
+    "word": "asking",
+    "start": 40.98,
+    "end": 41.48
+  },
+  {
+    "word": "what",
+    "start": 41.48,
+    "end": 41.78
+  },
+  {
+    "word": "did",
+    "start": 41.78,
+    "end": 41.96
+  },
+  {
+    "word": "they",
+    "start": 41.96,
+    "end": 42.14
+  },
+  {
+    "word": "say?",
+    "start": 42.14,
+    "end": 42.42
+  },
+  {
+    "word": "Ask",
+    "start": 42.82,
+    "end": 43.0
+  },
+  {
+    "word": "when",
+    "start": 43.0,
+    "end": 43.32
+  },
+  {
+    "word": "did",
+    "start": 43.32,
+    "end": 43.46
+  },
+  {
+    "word": "their",
+    "start": 43.46,
+    "end": 43.6
+  },
+  {
+    "word": "body",
+    "start": 43.6,
+    "end": 43.88
+  },
+  {
+    "word": "contradict",
+    "start": 43.88,
+    "end": 44.34
+  },
+  {
+    "word": "the",
+    "start": 44.34,
+    "end": 44.58
+  },
+  {
+    "word": "script?",
+    "start": 44.58,
+    "end": 44.96
+  },
+  {
+    "word": "That",
+    "start": 45.44,
+    "end": 45.7
+  },
+  {
+    "word": "one",
+    "start": 45.7,
+    "end": 45.96
+  },
+  {
+    "word": "question",
+    "start": 45.96,
+    "end": 46.5
+  },
+  {
+    "word": "upgrades",
+    "start": 46.5,
+    "end": 46.96
+  },
+  {
+    "word": "your",
+    "start": 46.96,
+    "end": 47.18
+  },
+  {
+    "word": "social",
+    "start": 47.18,
+    "end": 47.56
+  },
+  {
+    "word": "radar",
+    "start": 47.56,
+    "end": 47.92
+  },
+  {
+    "word": "instantly.",
+    "start": 47.92,
+    "end": 48.56
+  }
+]

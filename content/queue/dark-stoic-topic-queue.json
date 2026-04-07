@@ -1,0 +1,323 @@
+{
+  "format": "dark_stoic",
+  "version": 1,
+  "created": "2026-04-04",
+  "description": "30-theme topic queue for the dark-stoic content format. Classical oil painting visuals, deep authoritative voiceover, punchy gritty scripts with historical examples. Input queue for Script Engine Agent on format #2 production days.",
+  "visual_style_notes": "Caravaggio chiaroscuro, Baroque drama, Renaissance portraits, Rembrandt lighting. Dark backgrounds, rich amber/crimson tones, symbolic props (skulls, hourglasses, swords, scrolls). Avoid cartoon or modern aesthetics.",
+  "voiceover_notes": "Deep, slow, deliberate. Pauses for weight. No rush. Think Morgan Freeman narrating a funeral oration.",
+  "themes": [
+    {
+      "id": "ds-001",
+      "bucket": "stoicism_philosophy",
+      "title": "The Emperor's Private Journal",
+      "hook_angle": "The most powerful man in the world wrote himself notes on how to stay humble — and you've never read them.",
+      "historical_figures": ["Marcus Aurelius", "Epictetus"],
+      "painting_aesthetic": "contemplation — Roman emperor alone in tent at war, candlelight on parchment, Meditations open on desk",
+      "psychological_trigger": "curiosity + identity",
+      "monetization_angle": "Stoicism course or Meditations affiliate"
+    },
+    {
+      "id": "ds-002",
+      "bucket": "stoicism_philosophy",
+      "title": "The Disease of Praise",
+      "hook_angle": "Seneca warned that the moment you start performing for applause, you've already lost yourself — and social media made this a pandemic.",
+      "historical_figures": ["Seneca", "Nero"],
+      "painting_aesthetic": "power — Roman court scene, Seneca standing apart from sycophants surrounding Nero, golden throne room",
+      "psychological_trigger": "identity + pattern interrupt",
+      "monetization_angle": "Digital detox / self-mastery program"
+    },
+    {
+      "id": "ds-003",
+      "bucket": "stoicism_philosophy",
+      "title": "The Slave Who Owned Rome",
+      "hook_angle": "A crippled slave with nothing taught Rome's elite how to think — and they paid for the privilege.",
+      "historical_figures": ["Epictetus", "Marcus Aurelius (as student of Epictetus via Musonius Rufus)"],
+      "painting_aesthetic": "solitude — bare stone room, Epictetus on a wooden stool teaching a standing senator, dust motes in light",
+      "psychological_trigger": "curiosity + status inversion",
+      "monetization_angle": "Mindset coaching / philosophy community"
+    },
+    {
+      "id": "ds-004",
+      "bucket": "discipline_self_mastery",
+      "title": "The 4 AM Contract",
+      "hook_angle": "Every empire builder woke before their enemies — not because they had to, but because the first hour decides who owns the day.",
+      "historical_figures": ["Alexander the Great", "Frederick the Great"],
+      "painting_aesthetic": "solitude — predawn tent, armor being strapped on by candlelight, no servants visible",
+      "psychological_trigger": "fear of wasting potential + identity",
+      "monetization_angle": "Morning routine course / discipline program"
+    },
+    {
+      "id": "ds-005",
+      "bucket": "discipline_self_mastery",
+      "title": "The Art of Being Uncomfortable",
+      "hook_angle": "The Spartan who stole a fox and let it eat his stomach rather than get caught — that's the level of self-control most people can't even imagine.",
+      "historical_figures": ["Spartan boy and the fox (Plutarch)", "James Stockdale (POW, Stoic practitioner)"],
+      "painting_aesthetic": "death — dark Spartan barracks, boy cloaked in shadow, blood seeping through tunic, stoic expression",
+      "psychological_trigger": "shock + respect",
+      "monetization_angle": "Mental toughness workshop"
+    },
+    {
+      "id": "ds-006",
+      "bucket": "discipline_self_mastery",
+      "title": "One Word That Ended an Empire",
+      "hook_angle": "Cato the Younger chose to rip open his own guts rather than live under a tyrant — and that single act of defiance made him immortal.",
+      "historical_figures": ["Cato the Younger", "Julius Caesar"],
+      "painting_aesthetic": "death — Roman study, sword and scroll, Cato's final moment with utopian resolve, blood on marble",
+      "psychological_trigger": "identity + awe",
+      "monetization_angle": "Principles-based leadership course"
+    },
+    {
+      "id": "ds-007",
+      "bucket": "mortality_memento_mori",
+      "title": "The General's Skull on the Table",
+      "hook_angle": "Roman generals kept a slave behind them at triumphs whispering 'remember you will die' — because the moment you forget death, you lose everything.",
+      "historical_figures": ["Roman triumph tradition", "Marcus Aurelius"],
+      "painting_aesthetic": "death — triumph parade, golden chariot, slave leaning in to whisper, skull in background",
+      "psychological_trigger": "fear of mortality + urgency",
+      "monetization_angle": "Memento mori products (coins, art) / legacy planning"
+    },
+    {
+      "id": "ds-008",
+      "bucket": "mortality_memento_mori",
+      "title": "You're Already Dead (Act Accordingly)",
+      "hook_angle": "Marcus Aurelius wrote 'you could leave life right now' as a command to himself — not to be morbid, but to strip every excuse down to zero.",
+      "historical_figures": ["Marcus Aurelius", "Michel de Montaigne (who had a near-death experience that shaped his Essays)"],
+      "painting_aesthetic": "contemplation — emperor on horseback at dawn, enemy army on the horizon, closed eyes",
+      "psychological_trigger": "identity + existential urgency",
+      "monetization_angle": "Stoic journal / guided reflection"
+    },
+    {
+      "id": "ds-009",
+      "bucket": "mortality_memento_mori",
+      "title": "The Last Conversation",
+      "hook_angle": "Socrates drank the hemlock calmly while his friends wept — and his final words weren't about death, they were about a debt he owed.",
+      "historical_figures": ["Socrates", "Crito"],
+      "painting_aesthetic": "death — Athenian cell, cup of hemlock, friends collapsed in grief, Socrates seated upright and calm",
+      "psychological_trigger": "curiosity + reverence",
+      "monetization_angle": "Philosophy course / book affiliate"
+    },
+    {
+      "id": "ds-010",
+      "bucket": "legacy_what_you_leave_behind",
+      "title": "The Library That Outlived the Emperor",
+      "hook_angle": "Ashurbanipal built the world's first great library not because he was kind — but because he understood that whoever controls knowledge controls the future.",
+      "historical_figures": ["Ashurbanipal (Assyrian king)", "Hammurabi"],
+      "painting_aesthetic": "power — Assyrian palace, clay tablets being catalogued, king observing scribes, torchlit limestone halls",
+      "psychological_trigger": "curiosity + status ambition",
+      "monetization_angle": "Knowledge-based business course"
+    },
+    {
+      "id": "ds-011",
+      "bucket": "legacy_what_you_leave_behind",
+      "title": "The Man Who Burned His Own City",
+      "hook_angle": "Scipio Africanus wept watching Carthage burn — not for the enemy, but because he realized all empires eventually share that fate.",
+      "historical_figures": ["Scipio Aemilianus", "Polybius (who was standing beside him)"],
+      "painting_aesthetic": "death — city in flames from a hilltop, two silhouetted figures watching, sunset and fire merging",
+      "psychological_trigger": "existential weight + perspective shift",
+      "monetization_angle": "Long-term thinking / legacy building workshop"
+    },
+    {
+      "id": "ds-012",
+      "bucket": "legacy_what_you_leave_behind",
+      "title": "What They Carve on Your Stone",
+      "hook_angle": "For 2000 years people have walked past the same Roman tomb inscription — and it says the opposite of what you'd expect.",
+      "historical_figures": ["Roman epitaph tradition (non fui, fui, non sum, non curo)", "Epictetus on legacy"],
+      "painting_aesthetic": "contemplation — weathered Roman cemetery, moss-covered stone, inscription catching golden-hour light",
+      "psychological_trigger": "curiosity + existential reflection",
+      "monetization_angle": "Philosophy-based newsletter / community"
+    },
+    {
+      "id": "ds-013",
+      "bucket": "power_gained_lost",
+      "title": "The Man Who Made Himself a God",
+      "hook_angle": "Julius Caesar was stabbed 23 times by the men who once kissed his feet — because power without restraint always invites conspiracy.",
+      "historical_figures": ["Julius Caesar", "Brutus / Cassius"],
+      "painting_aesthetic": "death — Senate floor, toga soaked in blood, conspirators' blades raised, marble columns and shadow",
+      "psychological_trigger": "fear + status ambition",
+      "monetization_angle": "Leadership / power dynamics course"
+    },
+    {
+      "id": "ds-014",
+      "bucket": "power_gained_lost",
+      "title": "The Silent Takeover",
+      "hook_angle": "Augustus became the most powerful man in history by never appearing to want power at all — and every modern politician copies his playbook.",
+      "historical_figures": ["Augustus Caesar", "Maecenas (his image architect)"],
+      "painting_aesthetic": "power — Augustus in simple robes among lavish senators, subtle smirk, marble and gold, painted like a Vermeer interior",
+      "psychological_trigger": "curiosity + Machiavellian appeal",
+      "monetization_angle": "Influence / persuasion course"
+    },
+    {
+      "id": "ds-015",
+      "bucket": "power_gained_lost",
+      "title": "Why Empires Fall at Their Peak",
+      "hook_angle": "Every great empire reached its highest point the decade before it collapsed — and the same pattern is happening right now.",
+      "historical_figures": ["Edward Gibbon's Decline and Fall", "Oswald Spengler's civilizational cycles"],
+      "painting_aesthetic": "death — crumbling Roman aqueduct overgrown with vines, single figure in modern dress walking beneath, Caravaggio-style decay",
+      "psychological_trigger": "fear + pattern recognition",
+      "monetization_angle": "Macro thinking / financial literacy affiliate"
+    },
+    {
+      "id": "ds-016",
+      "bucket": "solitude_isolation",
+      "title": "The Loneliest Man in History",
+      "hook_angle": "Marcus Aurelius ruled the known world from a cold tent on the Danube frontier — and his private journal reveals a man who felt completely alone.",
+      "historical_figures": ["Marcus Aurelius at war with Germanic tribes", "Diogenes (chose solitude deliberately)"],
+      "painting_aesthetic": "solitude — frozen military camp at night, single oil lamp in imperial tent, emperor writing alone while snow falls",
+      "psychological_trigger": "empathy + identification with loneliness",
+      "monetization_angle": "Meditation / journaling practice"
+    },
+    {
+      "id": "ds-017",
+      "bucket": "solitude_isolation",
+      "title": "The Exile Who Came Back King",
+      "hook_angle": "Napoleon was banished to an island, escaped with 700 men, and walked toward an army sent to kill him — and they joined him instead.",
+      "historical_figures": ["Napoleon Bonaparte (Elba return, 1815)", "Cicero (exiled, returned)"],
+      "painting_aesthetic": "power — Napoleon on a rocky shore, arms open, soldiers lowering their weapons, dramatic coastline and grey sky",
+      "psychological_trigger": "underdog triumph + awe",
+      "monetization_angle": "Resilience course / comeback narrative program"
+    },
+    {
+      "id": "ds-018",
+      "bucket": "solitude_isolation",
+      "title": "The Cave and the Kingdom",
+      "hook_angle": "Diogenes lived in a barrel and told Alexander the Great to move because he was blocking the sunlight — and Alexander admitted he was right.",
+      "historical_figures": ["Diogenes of Sinope", "Alexander the Great"],
+      "painting_aesthetic": "contemplation — dusty street, Diogenes in his barrel, Alexander's shadow falling across him, golden light, Rembrandt-style",
+      "psychological_trigger": "status inversion + humor + curiosity",
+      "monetization_angle": "Minimalism / anti-consumerism angle or philosophy content"
+    },
+    {
+      "id": "ds-019",
+      "bucket": "sacrifice_cost_of_greatness",
+      "title": "The Price of the Crown",
+      "hook_angle": "Alexander the Great conquered the known world by 30 and died alone in Babylon — and his last words suggest he knew the cost all along.",
+      "historical_figures": ["Alexander the Great", "Hephaestion (his closest companion who died shortly before him)"],
+      "painting_aesthetic": "death — Babylonian palace bedroom, Alexander on his deathbed, generals weeping, incense and gold but hollow",
+      "psychological_trigger": "fear of ambition's cost + curiosity",
+      "monetization_angle": "Burnout prevention / balanced ambition coaching"
+    },
+    {
+      "id": "ds-020",
+      "bucket": "sacrifice_cost_of_greatness",
+      "title": "The Commander Who Killed His Own Son",
+      "hook_angle": "A Roman commander ordered his own son executed for disobeying orders — and Rome built him a statue for it.",
+      "historical_figures": ["Lucius Junius Brutus (executed his sons for conspiracy)", "Manlius Torquatus (same act, different era)"],
+      "painting_aesthetic": "power — Roman tribunal, father's face stone-still as son is led away, crowd in shadow, blood-red drape",
+      "psychological_trigger": "shock + moral weight",
+      "monetization_angle": "Principles / leadership sacrifice content"
+    },
+    {
+      "id": "ds-021",
+      "bucket": "sacrifice_cost_of_greatness",
+      "title": "What 300 Men Knew That You Don't",
+      "hook_angle": "The 300 Spartans at Thermopylae knew they would die and went anyway — not because they were fearless, but because they feared disgrace more.",
+      "historical_figures": ["King Leonidas", "The 300 Spartans at Thermopylae (480 BC)"],
+      "painting_aesthetic": "battle — narrow pass, Spartans in phalanx under overwhelming arrows, sunset behind the mountains, oil-paint texture",
+      "psychological_trigger": "awe + identity",
+      "monetization_angle": "Courage / discipline challenge program"
+    },
+    {
+      "id": "ds-022",
+      "bucket": "dark_psychology",
+      "title": "The Manipulator's Prayer",
+      "hook_angle": "Machiavelli wrote that a leader must learn how not to be good — and 500 years later, every Fortune 500 boardroom still runs on that advice.",
+      "historical_figures": ["Niccolò Machiavelli", "Cesare Borgia (Machiavelli's real-world model)"],
+      "painting_aesthetic": "power — Renaissance study, Machiavelli at a desk with The Prince manuscript, dagger and map beside it, candlelit",
+      "psychological_trigger": "curiosity + forbidden knowledge",
+      "monetization_angle": "Dark psychology awareness / defense course"
+    },
+    {
+      "id": "ds-023",
+      "bucket": "dark_psychology",
+      "title": "The Loyalty Trap",
+      "hook_angle": "The most dangerous manipulation isn't lying — it's making someone so loyal they'll ignore every red flag you wave at them.",
+      "historical_figures": ["Cult loyalty dynamics (Jonestown as cautionary)", "Cialdini's commitment/consistency principle in historical context"],
+      "painting_aesthetic": "contemplation — dark room, single figure seated, multiple doors with light but choosing the dark one, Baroque shadow play",
+      "psychological_trigger": "fear + self-assessment",
+      "monetization_angle": "Relationship psychology / boundaries course"
+    },
+    {
+      "id": "ds-024",
+      "bucket": "dark_psychology",
+      "title": "How to Read Anyone in 10 Seconds",
+      "hook_angle": "Roman orators could tell whether a senator was lying by watching one specific muscle in the face — and modern psychology confirmed they were right.",
+      "historical_figures": ["Cicero (master of reading the Senate)", "Paul Ekman's micro-expression research"],
+      "painting_aesthetic": "contemplation — close-up of two faces in profile, Caravaggio-style chiaroscuro, one speaking one observing, tension",
+      "psychological_trigger": "curiosity + competitive advantage",
+      "monetization_angle": "Body language / people-reading course"
+    },
+    {
+      "id": "ds-025",
+      "bucket": "historical_lessons",
+      "title": "The Bridge Too Far",
+      "hook_angle": "Horatius held a bridge alone against an army because he understood something most people never learn: one man's courage can paralyze a thousand.",
+      "historical_figures": ["Horatius Cocles (Roman hero at the Sublician Bridge)", "Leonidas at Thermopylae"],
+      "painting_aesthetic": "battle — single armored figure on a wooden bridge, Etruscan army massed on the far side, river below, dramatic sky",
+      "psychological_trigger": "awe + courage inspiration",
+      "monetization_angle": "Courage / resilience program"
+    },
+    {
+      "id": "ds-026",
+      "bucket": "historical_lessons",
+      "title": "The Elephant in the Mountains",
+      "hook_angle": "Hannibal crossed the Alps with war elephants to attack Rome from a direction no one thought possible — and the lesson applies to every obstacle you face.",
+      "historical_figures": ["Hannibal Barca", "Scipio Africanus (who eventually defeated him using Hannibal's own tactics)"],
+      "painting_aesthetic": "battle — snow-covered mountain pass, elephants emerging from blizzard, Carthaginian soldiers exhausted but determined",
+      "psychological_trigger": "awe + problem-solving identity",
+      "monetization_angle": "Strategic thinking / entrepreneurship course"
+    },
+    {
+      "id": "ds-027",
+      "bucket": "historical_lessons",
+      "title": "How Rome Conquered by Forgiving",
+      "hook_angle": "Rome's real secret weapon wasn't the legion — it was offering defeated enemies Roman citizenship, turning enemies into allies faster than any army could.",
+      "historical_figures": ["Roman citizenship policy after Social War", "Gaius Marius"],
+      "painting_aesthetic": "power — Roman forum, defeated leader being handed a scroll (citizenship), legionaries watching, golden light",
+      "psychological_trigger": "counterintuitive truth + status insight",
+      "monetization_angle": "Negotiation / alliance-building course"
+    },
+    {
+      "id": "ds-028",
+      "bucket": "modern_grit",
+      "title": "The Orphan Who Built an Empire",
+      "hook_angle": "An illegitimate orphan became the richest man in history — and his method was so simple most people refuse to believe it works.",
+      "historical_figures": ["Mayer Amschel Rothschild (born in a Jewish ghetto, built a banking dynasty)", "Cosimo de' Medici"],
+      "painting_aesthetic": "power — contrast scene: dark ghetto alley on one side, gilded counting house on the other, single figure walking between them",
+      "psychological_trigger": "underdog + curiosity + aspiration",
+      "monetization_angle": "Wealth-building / financial literacy program"
+    },
+    {
+      "id": "ds-029",
+      "bucket": "modern_grit",
+      "title": "From Prison to Presidency",
+      "hook_angle": "Nelson Mandela spent 27 years in a cell and walked out without bitterness — and the psychological trick he used in prison is something anyone can learn.",
+      "historical_figures": ["Nelson Mandela (Robben Island)", "Viktor Frankl (Auschwitz, Logotherapy)"],
+      "painting_aesthetic": "solitude — prison cell bars casting long shadows, figure seated upright in meditation, narrow beam of light from a high window",
+      "psychological_trigger": "awe + identity + hope",
+      "monetization_angle": "Resilience / mindset mastery course"
+    },
+    {
+      "id": "ds-030",
+      "bucket": "modern_grit",
+      "title": "The Man Who Refused to Quit",
+      "hook_angle": "Lincoln lost every major election, went bankrupt, had a nervous breakdown, and then became the president who held a nation together.",
+      "historical_figures": ["Abraham Lincoln", "Ulysses S. Grant (failed businessman before becoming the winning general)"],
+      "painting_aesthetic": "contemplation — Lincoln alone at a desk by candlelight, Civil War maps spread before him, exhausted but resolute, Rembrandt shadows",
+      "psychological_trigger": "perseverance + identification",
+      "monetization_angle": "Grit / resilience coaching program"
+    }
+  ],
+  "bucket_summary": {
+    "stoicism_philosophy": { "count": 3, "theme_ids": ["ds-001", "ds-002", "ds-003"] },
+    "discipline_self_mastery": { "count": 3, "theme_ids": ["ds-004", "ds-005", "ds-006"] },
+    "mortality_memento_mori": { "count": 3, "theme_ids": ["ds-007", "ds-008", "ds-009"] },
+    "legacy_what_you_leave_behind": { "count": 3, "theme_ids": ["ds-010", "ds-011", "ds-012"] },
+    "power_gained_lost": { "count": 3, "theme_ids": ["ds-013", "ds-014", "ds-015"] },
+    "solitude_isolation": { "count": 3, "theme_ids": ["ds-016", "ds-017", "ds-018"] },
+    "sacrifice_cost_of_greatness": { "count": 3, "theme_ids": ["ds-019", "ds-020", "ds-021"] },
+    "dark_psychology": { "count": 3, "theme_ids": ["ds-022", "ds-023", "ds-024"] },
+    "historical_lessons": { "count": 3, "theme_ids": ["ds-025", "ds-026", "ds-027"] },
+    "modern_grit": { "count": 3, "theme_ids": ["ds-028", "ds-029", "ds-030"] }
+  },
+  "usage_notes": "This queue feeds the Script Engine Agent. Each theme can be used as a standalone video or combined across themes for multi-part series. Themes are ordered by bucket but should be interleaved in production to avoid content fatigue in a single niche. Painting aesthetic descriptions are prompts for visual asset generation."
+}

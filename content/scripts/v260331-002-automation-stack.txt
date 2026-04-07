@@ -1,0 +1,8 @@
+This is my zero dollar AI stack that replaced thousands in monthly overhead.
+For writing and planning, I use ChatGPT.
+For automations, I use Make.
+For voice and presentation, I use ElevenLabs and CapCut.
+For visuals, I combine AI images and stock clips.
+This stack handles research, scripting, production, and publishing.
+If you are building solo, this is how you scale output without scaling payroll.
+Comment STACK and I will share the full setup template.

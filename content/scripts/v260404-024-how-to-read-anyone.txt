@@ -1,0 +1,34 @@
+PRIMARY
+HOOK: Lincoln could read anyone in 10 seconds. He never told them how.
+SCRIPT:
+[0:00-0:04] Lincoln could read anyone in 10 seconds. He never told them how.
+[0:04-0:10] His method was brutal in its simplicity. When a stranger arrived at the White House, Lincoln watched how they treated the doorman. Not the senator. The doorman. That one moment told him everything he needed to know.
+[0:10-0:18] Machiavelli wrote it 400 years earlier: "The first method for estimating the intelligence of a ruler is to look at the men he has around him." You don't read the person. You read who they tolerate. Who they keep close. Who they dismiss.
+[0:18-0:27] Sun Tzu said all warfare is based on deception. So is every conversation. The most relaxed person in a negotiation is either the most powerful — or the most afraid. The difference? Watch what they protect. Their image. Their ego. Their comfort.
+[0:27-0:35] Psychology confirmed what these men already knew. In any room, 75% of people will publicly agree with something they privately know is wrong — just to belong. The one who stays silent when everyone else nods? That's the one paying attention. That's the one you need to understand.
+[0:35-0:40] Most people telegraph everything. Status anxiety. Hidden agenda. Loyalty ceiling. They show you in the first 10 seconds — before they've said a word. You just have to know where to look.
+[0:40-0:44] Stop listening to what people say. Start watching what they protect.
+ESTIMATED DURATION: 44 seconds
+PSYCHOLOGICAL TRIGGERS USED: curiosity activation, fear of being read, identity/status aspiration, social proof (historical authority), insecurity gap
+MONETIZATION CTA: Follow for the dark psychology tools the most powerful people in history actually used.
+
+TEXT_OVERLAYS:
+[0:02] "10 seconds."
+[0:10] "Watch who they ignore."
+[0:25] "75% will lie to belong."
+[0:37] "They show you everything."
+[0:41] "Watch what they protect."
+
+ALTERNATIVE 1
+HOOK: The most dangerous person in any room noticed everything before anyone spoke.
+SCRIPT:
+[0:00-0:04] The most dangerous person in any room noticed everything before anyone spoke.
+[0:04-0:10] Bismarck ran an empire from dinner tables. He'd serve expensive wine and watch who drank too fast — anxiety. Who held their glass at the stem — status insecurity. Who glanced at the door — divided loyalties. He read the room before anyone realized they were being read.
+[0:10-0:18] This is not a modern skill. Machiavelli taught it in 1513. Sun Tzu taught it in 500 BC. The principle is always the same: people reveal who they are through what they instinctively protect. Their reputation. Their comfort. Their fear.
+[0:18-0:27] Lincoln's test was simpler than any of them. He watched how powerful visitors treated people who had no power. Those who were rude to servants were always, eventually, rude to Lincoln. The mask slips fastest when there's no audience worth impressing.
+[0:27-0:36] Here's what that means in practice. In any high-stakes room, the person talking the most is the least secure. The person who asks the most questions has already won. And the person whose feet point toward the exit — even if their smile is locked in — is already gone.
+[0:36-0:40] You're being read right now. You were read the moment you walked in. The question is whether you're reading back.
+[0:40-0:44] Know your enemy. Know yourself. That's not a philosophy. That's a weapon.
+ESTIMATED DURATION: 44 seconds
+PSYCHOLOGICAL TRIGGERS USED: curiosity, fear of being observed, power aspiration, historical authority (Bismarck, Lincoln, Machiavelli, Sun Tzu)
+MONETIZATION CTA: Save this. These are the tools — follow for more.

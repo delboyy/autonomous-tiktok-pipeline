@@ -1,0 +1,767 @@
+[
+  {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.16
+  },
+  {
+    "word": "manipulation",
+    "start": 0.16,
+    "end": 0.64
+  },
+  {
+    "word": "tactic",
+    "start": 0.64,
+    "end": 1.16
+  },
+  {
+    "word": "every",
+    "start": 1.16,
+    "end": 1.6
+  },
+  {
+    "word": "CEO",
+    "start": 1.6,
+    "end": 2.0
+  },
+  {
+    "word": "uses",
+    "start": 2.0,
+    "end": 2.38
+  },
+  {
+    "word": "that",
+    "start": 2.38,
+    "end": 2.6
+  },
+  {
+    "word": "nobody",
+    "start": 2.6,
+    "end": 2.98
+  },
+  {
+    "word": "talks",
+    "start": 2.98,
+    "end": 3.32
+  },
+  {
+    "word": "about,",
+    "start": 3.32,
+    "end": 3.68
+  },
+  {
+    "word": "and",
+    "start": 3.92,
+    "end": 4.14
+  },
+  {
+    "word": "once",
+    "start": 4.14,
+    "end": 4.44
+  },
+  {
+    "word": "you",
+    "start": 4.44,
+    "end": 4.6
+  },
+  {
+    "word": "see",
+    "start": 4.6,
+    "end": 4.84
+  },
+  {
+    "word": "it,",
+    "start": 4.84,
+    "end": 5.0
+  },
+  {
+    "word": "you",
+    "start": 5.12,
+    "end": 5.18
+  },
+  {
+    "word": "cannot",
+    "start": 5.18,
+    "end": 5.52
+  },
+  {
+    "word": "unsee",
+    "start": 5.52,
+    "end": 6.18
+  },
+  {
+    "word": "it.",
+    "start": 6.18,
+    "end": 6.48
+  },
+  {
+    "word": "Most",
+    "start": 6.66,
+    "end": 6.8
+  },
+  {
+    "word": "people",
+    "start": 6.8,
+    "end": 7.1
+  },
+  {
+    "word": "think",
+    "start": 7.1,
+    "end": 7.36
+  },
+  {
+    "word": "power",
+    "start": 7.36,
+    "end": 7.72
+  },
+  {
+    "word": "is",
+    "start": 7.72,
+    "end": 7.9
+  },
+  {
+    "word": "about",
+    "start": 7.9,
+    "end": 8.06
+  },
+  {
+    "word": "having",
+    "start": 8.06,
+    "end": 8.42
+  },
+  {
+    "word": "better",
+    "start": 8.42,
+    "end": 8.78
+  },
+  {
+    "word": "ideas.",
+    "start": 8.78,
+    "end": 9.2
+  },
+  {
+    "word": "It",
+    "start": 9.74,
+    "end": 9.86
+  },
+  {
+    "word": "is",
+    "start": 9.86,
+    "end": 9.96
+  },
+  {
+    "word": "not.",
+    "start": 9.96,
+    "end": 10.22
+  },
+  {
+    "word": "Power",
+    "start": 10.62,
+    "end": 10.92
+  },
+  {
+    "word": "is",
+    "start": 10.92,
+    "end": 11.1
+  },
+  {
+    "word": "about",
+    "start": 11.1,
+    "end": 11.26
+  },
+  {
+    "word": "controlling",
+    "start": 11.26,
+    "end": 11.84
+  },
+  {
+    "word": "the",
+    "start": 11.84,
+    "end": 12.04
+  },
+  {
+    "word": "story",
+    "start": 12.04,
+    "end": 12.42
+  },
+  {
+    "word": "before",
+    "start": 12.42,
+    "end": 12.82
+  },
+  {
+    "word": "the",
+    "start": 12.82,
+    "end": 13.08
+  },
+  {
+    "word": "meeting",
+    "start": 13.08,
+    "end": 13.32
+  },
+  {
+    "word": "even",
+    "start": 13.32,
+    "end": 13.7
+  },
+  {
+    "word": "starts.",
+    "start": 13.7,
+    "end": 14.12
+  },
+  {
+    "word": "Machiavelli",
+    "start": 14.94,
+    "end": 15.44
+  },
+  {
+    "word": "called",
+    "start": 15.44,
+    "end": 15.66
+  },
+  {
+    "word": "it",
+    "start": 15.66,
+    "end": 15.82
+  },
+  {
+    "word": "Fox",
+    "start": 15.82,
+    "end": 16.06
+  },
+  {
+    "word": "and",
+    "start": 16.06,
+    "end": 16.48
+  },
+  {
+    "word": "Lion.",
+    "start": 16.48,
+    "end": 16.74
+  },
+  {
+    "word": "Look",
+    "start": 17.26,
+    "end": 17.36
+  },
+  {
+    "word": "warm.",
+    "start": 17.36,
+    "end": 17.82
+  },
+  {
+    "word": "Stay",
+    "start": 18.46,
+    "end": 18.72
+  },
+  {
+    "word": "ruthless.",
+    "start": 18.72,
+    "end": 19.18
+  },
+  {
+    "word": "You",
+    "start": 19.74,
+    "end": 19.86
+  },
+  {
+    "word": "use",
+    "start": 19.86,
+    "end": 20.16
+  },
+  {
+    "word": "charm",
+    "start": 20.16,
+    "end": 20.54
+  },
+  {
+    "word": "to",
+    "start": 20.54,
+    "end": 20.78
+  },
+  {
+    "word": "lower",
+    "start": 20.78,
+    "end": 21.02
+  },
+  {
+    "word": "defenses,",
+    "start": 21.02,
+    "end": 21.54
+  },
+  {
+    "word": "then",
+    "start": 21.88,
+    "end": 22.1
+  },
+  {
+    "word": "force",
+    "start": 22.1,
+    "end": 22.4
+  },
+  {
+    "word": "to",
+    "start": 22.4,
+    "end": 22.64
+  },
+  {
+    "word": "close",
+    "start": 22.64,
+    "end": 22.88
+  },
+  {
+    "word": "outcomes.",
+    "start": 22.88,
+    "end": 23.4
+  },
+  {
+    "word": "Modern",
+    "start": 24.04,
+    "end": 24.3
+  },
+  {
+    "word": "boardrooms",
+    "start": 24.3,
+    "end": 24.8
+  },
+  {
+    "word": "call",
+    "start": 24.8,
+    "end": 25.04
+  },
+  {
+    "word": "this",
+    "start": 25.04,
+    "end": 25.26
+  },
+  {
+    "word": "leadership",
+    "start": 25.26,
+    "end": 25.76
+  },
+  {
+    "word": "presence.",
+    "start": 25.76,
+    "end": 26.18
+  },
+  {
+    "word": "Psychology",
+    "start": 26.66,
+    "end": 27.22
+  },
+  {
+    "word": "calls",
+    "start": 27.22,
+    "end": 27.54
+  },
+  {
+    "word": "it",
+    "start": 27.54,
+    "end": 27.7
+  },
+  {
+    "word": "frame",
+    "start": 27.7,
+    "end": 28.04
+  },
+  {
+    "word": "control.",
+    "start": 28.04,
+    "end": 28.54
+  },
+  {
+    "word": "Same",
+    "start": 28.54,
+    "end": 29.24
+  },
+  {
+    "word": "data,",
+    "start": 29.24,
+    "end": 29.64
+  },
+  {
+    "word": "different",
+    "start": 29.8,
+    "end": 30.04
+  },
+  {
+    "word": "frame,",
+    "start": 30.04,
+    "end": 30.42
+  },
+  {
+    "word": "different",
+    "start": 30.66,
+    "end": 30.88
+  },
+  {
+    "word": "decision.",
+    "start": 30.88,
+    "end": 31.36
+  },
+  {
+    "word": "We",
+    "start": 31.68,
+    "end": 31.96
+  },
+  {
+    "word": "are",
+    "start": 31.96,
+    "end": 32.06
+  },
+  {
+    "word": "cutting",
+    "start": 32.06,
+    "end": 32.32
+  },
+  {
+    "word": "jobs,",
+    "start": 32.32,
+    "end": 32.68
+  },
+  {
+    "word": "becomes",
+    "start": 32.68,
+    "end": 33.1
+  },
+  {
+    "word": "we",
+    "start": 33.1,
+    "end": 33.44
+  },
+  {
+    "word": "are",
+    "start": 33.44,
+    "end": 33.54
+  },
+  {
+    "word": "protecting",
+    "start": 33.54,
+    "end": 34.06
+  },
+  {
+    "word": "long",
+    "start": 34.06,
+    "end": 34.42
+  },
+  {
+    "word": "-term",
+    "start": 34.42,
+    "end": 34.7
+  },
+  {
+    "word": "stability.",
+    "start": 34.7,
+    "end": 35.32
+  },
+  {
+    "word": "Add",
+    "start": 35.92,
+    "end": 36.06
+  },
+  {
+    "word": "dark",
+    "start": 36.06,
+    "end": 36.38
+  },
+  {
+    "word": "triad",
+    "start": 36.38,
+    "end": 36.8
+  },
+  {
+    "word": "confidence,",
+    "start": 36.8,
+    "end": 37.3
+  },
+  {
+    "word": "zero",
+    "start": 37.88,
+    "end": 38.16
+  },
+  {
+    "word": "visible",
+    "start": 38.16,
+    "end": 38.6
+  },
+  {
+    "word": "doubt,",
+    "start": 38.6,
+    "end": 38.88
+  },
+  {
+    "word": "high",
+    "start": 39.34,
+    "end": 39.48
+  },
+  {
+    "word": "certainty",
+    "start": 39.48,
+    "end": 39.98
+  },
+  {
+    "word": "under",
+    "start": 39.98,
+    "end": 40.26
+  },
+  {
+    "word": "pressure,",
+    "start": 40.26,
+    "end": 40.66
+  },
+  {
+    "word": "and",
+    "start": 40.9,
+    "end": 41.14
+  },
+  {
+    "word": "people",
+    "start": 41.14,
+    "end": 41.4
+  },
+  {
+    "word": "read",
+    "start": 41.4,
+    "end": 41.7
+  },
+  {
+    "word": "that",
+    "start": 41.7,
+    "end": 41.9
+  },
+  {
+    "word": "certainty",
+    "start": 41.9,
+    "end": 42.34
+  },
+  {
+    "word": "as",
+    "start": 42.34,
+    "end": 42.58
+  },
+  {
+    "word": "competence.",
+    "start": 42.58,
+    "end": 43.06
+  },
+  {
+    "word": "Watch",
+    "start": 43.82,
+    "end": 44.0
+  },
+  {
+    "word": "for",
+    "start": 44.0,
+    "end": 44.22
+  },
+  {
+    "word": "this",
+    "start": 44.22,
+    "end": 44.36
+  },
+  {
+    "word": "in",
+    "start": 44.36,
+    "end": 44.52
+  },
+  {
+    "word": "your",
+    "start": 44.52,
+    "end": 44.62
+  },
+  {
+    "word": "next",
+    "start": 44.62,
+    "end": 44.82
+  },
+  {
+    "word": "meeting.",
+    "start": 44.82,
+    "end": 45.2
+  },
+  {
+    "word": "Who",
+    "start": 45.62,
+    "end": 45.76
+  },
+  {
+    "word": "names",
+    "start": 45.76,
+    "end": 46.02
+  },
+  {
+    "word": "the",
+    "start": 46.02,
+    "end": 46.2
+  },
+  {
+    "word": "problem?",
+    "start": 46.2,
+    "end": 46.62
+  },
+  {
+    "word": "Who",
+    "start": 46.98,
+    "end": 47.14
+  },
+  {
+    "word": "names",
+    "start": 47.14,
+    "end": 47.38
+  },
+  {
+    "word": "the",
+    "start": 47.38,
+    "end": 47.58
+  },
+  {
+    "word": "trade",
+    "start": 47.58,
+    "end": 47.78
+  },
+  {
+    "word": "-off,",
+    "start": 47.78,
+    "end": 48.0
+  },
+  {
+    "word": "and",
+    "start": 48.22,
+    "end": 48.42
+  },
+  {
+    "word": "who",
+    "start": 48.42,
+    "end": 48.64
+  },
+  {
+    "word": "names",
+    "start": 48.64,
+    "end": 48.92
+  },
+  {
+    "word": "the",
+    "start": 48.92,
+    "end": 49.08
+  },
+  {
+    "word": "timeline?",
+    "start": 49.08,
+    "end": 49.42
+  },
+  {
+    "word": "That",
+    "start": 49.94,
+    "end": 50.14
+  },
+  {
+    "word": "person",
+    "start": 50.14,
+    "end": 50.48
+  },
+  {
+    "word": "is",
+    "start": 50.48,
+    "end": 50.64
+  },
+  {
+    "word": "not",
+    "start": 50.64,
+    "end": 50.78
+  },
+  {
+    "word": "participating.",
+    "start": 50.78,
+    "end": 51.42
+  },
+  {
+    "word": "They",
+    "start": 51.8,
+    "end": 51.94
+  },
+  {
+    "word": "are",
+    "start": 51.94,
+    "end": 52.04
+  },
+  {
+    "word": "running",
+    "start": 52.04,
+    "end": 52.32
+  },
+  {
+    "word": "the",
+    "start": 52.32,
+    "end": 52.54
+  },
+  {
+    "word": "room.",
+    "start": 52.54,
+    "end": 52.86
+  },
+  {
+    "word": "Save",
+    "start": 52.86,
+    "end": 53.74
+  },
+  {
+    "word": "this",
+    "start": 53.74,
+    "end": 54.02
+  },
+  {
+    "word": "for",
+    "start": 54.02,
+    "end": 54.24
+  },
+  {
+    "word": "your",
+    "start": 54.24,
+    "end": 54.36
+  },
+  {
+    "word": "next",
+    "start": 54.36,
+    "end": 54.58
+  },
+  {
+    "word": "negotiation,",
+    "start": 54.58,
+    "end": 55.46
+  },
+  {
+    "word": "then",
+    "start": 55.74,
+    "end": 56.02
+  },
+  {
+    "word": "follow",
+    "start": 56.02,
+    "end": 56.42
+  },
+  {
+    "word": "for",
+    "start": 56.42,
+    "end": 56.64
+  },
+  {
+    "word": "more",
+    "start": 56.64,
+    "end": 56.9
+  },
+  {
+    "word": "power",
+    "start": 56.9,
+    "end": 57.32
+  },
+  {
+    "word": "psychology",
+    "start": 57.32,
+    "end": 58.02
+  },
+  {
+    "word": "breakdowns.",
+    "start": 58.02,
+    "end": 58.86
+  }
+]

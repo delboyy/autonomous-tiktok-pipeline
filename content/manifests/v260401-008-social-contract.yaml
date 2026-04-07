@@ -1,0 +1,15 @@
+video_id: v260401-008-social-contract
+script_path: content/scripts/v260401-008-social-contract.txt
+hook_id: tik16-08-social-contract
+research_ids: [14, 34, 38]
+format: hidden_system_reveal
+visual_style: dark_cinematic
+voice_style: authoritative_calm
+target_duration_sec: 45
+voice_id: EXAVITQu4vr4xnSDxMaL
+visual_prompts:
+  - "9:16 vertical corporate meeting where everyone nods despite visible private doubt, Abilene paradox tension, dark cinematic tone"
+  - "single dissenter breaking group consensus while others freeze, social conformity pressure in dramatic side lighting"
+  - "abstract in-group circle closing ranks around members, invisible loyalty contract represented visually, noir style"
+  - "one strategist connecting two disconnected executive groups in separate rooms, structural holes advantage, moody composition"
+  - "final power shot of connector at center of network lines controlling information flow, dark high-status aesthetic"

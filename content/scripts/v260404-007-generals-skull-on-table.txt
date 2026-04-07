@@ -1,0 +1,25 @@
+PRIMARY
+HOOK: The greatest generals in history kept a skull on their desk — not as a decoration. As a weapon.
+SCRIPT:
+[0:00-0:04] The greatest generals in history kept a skull on their desk — not as a decoration. As a weapon.
+[0:04-0:13] Alexander the Great. Seneca. They both understood: when you truly accept that you will die, your tolerance for wasted time collapses. Petty politics. Pointless delays. Comfort. All of it becomes unbearable.
+[0:13-0:22] The Romans called it memento mori — remember you will die. It was not philosophy. It was a tactical edge. Generals used it before battle. Emperors used it on the throne.
+[0:22-0:32] The men history remembers were not the most talented. They were the most urgent. They felt the clock. They let it drive them. They never let comfort convince them there was more time.
+[0:32-0:40] The skull on the table is the only honest advisor in the room. It doesn't flatter you. It doesn't tell you there is time later. It just tells you the truth.
+[0:40-0:44] Urgency is not anxiety. It is clarity. Put the skull on your table.
+ESTIMATED DURATION: 44 seconds
+PSYCHOLOGICAL TRIGGERS USED: mortality salience, urgency activation, identity challenge, historical authority (Alexander, Seneca, Roman tradition)
+MONETIZATION CTA: Follow for the psychology of people who actually moved history.
+
+ALTERNATIVE 1
+HOOK: Memento mori wasn't a philosophy — it was the sharpest psychological weapon ever invented.
+SCRIPT:
+[0:00-0:04] Memento mori wasn't a philosophy — it was the sharpest psychological weapon ever invented.
+[0:04-0:12] Roman generals had a slave ride beside them in triumph — not to serve them, but to whisper: "Remember you will die." At the height of their power. At their greatest moment. They chose to remember death.
+[0:12-0:20] Seneca wrote it plainly: "While we delay, life passes." He didn't mean it as comfort. He meant it as an accelerant. Once you accept the endpoint, every hour left becomes precious and finite.
+[0:20-0:30] Most people operate as though time is unlimited. They let weeks pass in low-grade comfort. They postpone the real work. They are planning to get serious — later. Later is the enemy.
+[0:30-0:38] Alexander's urgency wasn't superhuman courage. It was clear-eyed acceptance of the math. Every hour not used is permanently gone. No overtime. No second life.
+[0:38-0:44] The skull doesn't ask what you're waiting for. It already knows. So do you.
+ESTIMATED DURATION: 44 seconds
+PSYCHOLOGICAL TRIGGERS USED: mortality salience, procrastination confrontation, urgency, Roman authority
+MONETIZATION CTA: Save this. Most people need to hear it more than once.

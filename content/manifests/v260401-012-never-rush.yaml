@@ -1,0 +1,15 @@
+video_id: v260401-012-never-rush
+script_path: content/scripts/v260401-012-never-rush.txt
+hook_id: tik16-12-never-rush
+research_ids: [3, 8, costly-signaling]
+format: behavioral_pattern_reveal
+visual_style: dark_cinematic
+voice_style: authoritative_calm
+target_duration_sec: 65
+voice_id: EXAVITQu4vr4xnSDxMaL
+visual_prompts:
+  - "9:16 vertical high-status executive moving at deliberate controlled pace through a glass corridor, others rush around them, cinematic noir"
+  - "close-up dominance scan in a room where one grounded figure holds stillness while others signal nervous movement"
+  - "slow deliberate pause before speaking, everyone leans in, authority through tempo control, dark premium palette"
+  - "frantic motion of people rushing visible in background while foreground figure sits calm and controlled, power contrast"
+  - "final shot of person who controls timing commanding full attention without a word, rank through stillness, moody cinematic"

@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,72,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,10,10,380,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.98,Default,,0,0,0,,What silence actually communicates
+Dialogue: 0,0:00:01.98,0:00:02.54,Default,,0,0,0,,in a high stakes
+Dialogue: 0,0:00:02.54,0:00:04.14,Default,,0,0,0,,negotiation and why the
+Dialogue: 0,0:00:04.14,0:00:05.18,Default,,0,0,0,,person who speaks first
+Dialogue: 0,0:00:05.18,0:00:07.24,Default,,0,0,0,,almost always loses? Most
+Dialogue: 0,0:00:07.24,0:00:08.42,Default,,0,0,0,,people think silence means
+Dialogue: 0,0:00:08.42,0:00:10.52,Default,,0,0,0,,uncertainty. In power dynamics,
+Dialogue: 0,0:00:10.78,0:00:12.08,Default,,0,0,0,,silence usually means control.
+Dialogue: 0,0:00:12.58,0:00:14.02,Default,,0,0,0,,High status negotiators speak
+Dialogue: 0,0:00:14.02,0:00:15.26,Default,,0,0,0,,less and pause longer
+Dialogue: 0,0:00:15.26,0:00:16.76,Default,,0,0,0,,because silence forces the
+Dialogue: 0,0:00:16.76,0:00:17.50,Default,,0,0,0,,other side to reveal
+Dialogue: 0,0:00:17.50,0:00:19.10,Default,,0,0,0,,pressure first. Then they
+Dialogue: 0,0:00:19.10,0:00:20.34,Default,,0,0,0,,use tactical empathy to
+Dialogue: 0,0:00:20.34,0:00:22.20,Default,,0,0,0,,steer without conceding, sounds
+Dialogue: 0,0:00:22.20,0:00:22.92,Default,,0,0,0,,like you are under
+Dialogue: 0,0:00:22.92,0:00:24.60,Default,,0,0,0,,timeline pressure. That label
+Dialogue: 0,0:00:24.60,0:00:25.82,Default,,0,0,0,,lowers resistance and buys
+Dialogue: 0,0:00:25.82,0:00:27.30,Default,,0,0,0,,information. Here is the
+Dialogue: 0,0:00:27.30,0:00:28.50,Default,,0,0,0,,trap. If you rush
+Dialogue: 0,0:00:28.50,0:00:29.30,Default,,0,0,0,,to fill the pause
+Dialogue: 0,0:00:29.30,0:00:30.18,Default,,0,0,0,,you hand over the
+Dialogue: 0,0:00:30.18,0:00:31.50,Default,,0,0,0,,anchor. The first number,
+Dialogue: 0,0:00:31.58,0:00:32.42,Default,,0,0,0,,the first frame, the
+Dialogue: 0,0:00:32.42,0:00:33.96,Default,,0,0,0,,first emotional reaction can
+Dialogue: 0,0:00:33.96,0:00:34.80,Default,,0,0,0,,lock the deal against
+Dialogue: 0,0:00:34.80,0:00:36.80,Default,,0,0,0,,you. Next negotiation, pause
+Dialogue: 0,0:00:36.80,0:00:37.72,Default,,0,0,0,,two beats longer than
+Dialogue: 0,0:00:37.72,0:00:39.22,Default,,0,0,0,,feels comfortable, label their
+Dialogue: 0,0:00:39.22,0:00:40.66,Default,,0,0,0,,pressure. Let them anchor
+Dialogue: 0,0:00:40.66,0:00:41.94,Default,,0,0,0,,themselves into your advantage.

@@ -1,0 +1,522 @@
+[
+  {
+    "word": "Here",
+    "start": 0.0,
+    "end": 0.18
+  },
+  {
+    "word": "is",
+    "start": 0.18,
+    "end": 0.38
+  },
+  {
+    "word": "the",
+    "start": 0.38,
+    "end": 0.46
+  },
+  {
+    "word": "status",
+    "start": 0.46,
+    "end": 0.82
+  },
+  {
+    "word": "rule",
+    "start": 0.82,
+    "end": 1.08
+  },
+  {
+    "word": "nobody",
+    "start": 1.08,
+    "end": 1.46
+  },
+  {
+    "word": "says",
+    "start": 1.46,
+    "end": 1.74
+  },
+  {
+    "word": "out",
+    "start": 1.74,
+    "end": 2.08
+  },
+  {
+    "word": "loud,",
+    "start": 2.08,
+    "end": 2.4
+  },
+  {
+    "word": "whoever",
+    "start": 2.8,
+    "end": 2.96
+  },
+  {
+    "word": "asks",
+    "start": 2.96,
+    "end": 3.48
+  },
+  {
+    "word": "for",
+    "start": 3.48,
+    "end": 3.7
+  },
+  {
+    "word": "permission",
+    "start": 3.7,
+    "end": 4.1
+  },
+  {
+    "word": "is",
+    "start": 4.1,
+    "end": 4.4
+  },
+  {
+    "word": "accepting",
+    "start": 4.4,
+    "end": 4.82
+  },
+  {
+    "word": "lower",
+    "start": 4.82,
+    "end": 5.14
+  },
+  {
+    "word": "rank.",
+    "start": 5.14,
+    "end": 5.56
+  },
+  {
+    "word": "That",
+    "start": 5.92,
+    "end": 6.28
+  },
+  {
+    "word": "is",
+    "start": 6.28,
+    "end": 6.38
+  },
+  {
+    "word": "why",
+    "start": 6.38,
+    "end": 6.58
+  },
+  {
+    "word": "top",
+    "start": 6.58,
+    "end": 6.9
+  },
+  {
+    "word": "operators",
+    "start": 6.9,
+    "end": 7.58
+  },
+  {
+    "word": "rarely",
+    "start": 7.58,
+    "end": 8.04
+  },
+  {
+    "word": "ask,",
+    "start": 8.04,
+    "end": 8.58
+  },
+  {
+    "word": "can",
+    "start": 8.74,
+    "end": 8.88
+  },
+  {
+    "word": "I?",
+    "start": 8.88,
+    "end": 9.3
+  },
+  {
+    "word": "They",
+    "start": 9.84,
+    "end": 9.92
+  },
+  {
+    "word": "ask,",
+    "start": 9.92,
+    "end": 10.24
+  },
+  {
+    "word": "which",
+    "start": 10.4,
+    "end": 10.56
+  },
+  {
+    "word": "option",
+    "start": 10.56,
+    "end": 11.04
+  },
+  {
+    "word": "do",
+    "start": 11.04,
+    "end": 11.22
+  },
+  {
+    "word": "you",
+    "start": 11.22,
+    "end": 11.32
+  },
+  {
+    "word": "prefer?",
+    "start": 11.32,
+    "end": 11.64
+  },
+  {
+    "word": "Same",
+    "start": 12.5,
+    "end": 12.78
+  },
+  {
+    "word": "objective,",
+    "start": 12.78,
+    "end": 13.34
+  },
+  {
+    "word": "different",
+    "start": 13.74,
+    "end": 14.06
+  },
+  {
+    "word": "power",
+    "start": 14.06,
+    "end": 14.42
+  },
+  {
+    "word": "position.",
+    "start": 14.42,
+    "end": 14.9
+  },
+  {
+    "word": "This",
+    "start": 15.26,
+    "end": 15.38
+  },
+  {
+    "word": "comes",
+    "start": 15.38,
+    "end": 15.68
+  },
+  {
+    "word": "from",
+    "start": 15.68,
+    "end": 15.9
+  },
+  {
+    "word": "constraint",
+    "start": 15.9,
+    "end": 16.36
+  },
+  {
+    "word": "framing.",
+    "start": 16.36,
+    "end": 16.86
+  },
+  {
+    "word": "Give",
+    "start": 17.52,
+    "end": 17.64
+  },
+  {
+    "word": "two",
+    "start": 17.64,
+    "end": 17.96
+  },
+  {
+    "word": "paths",
+    "start": 17.96,
+    "end": 18.26
+  },
+  {
+    "word": "that",
+    "start": 18.26,
+    "end": 18.56
+  },
+  {
+    "word": "both",
+    "start": 18.56,
+    "end": 18.9
+  },
+  {
+    "word": "move",
+    "start": 18.9,
+    "end": 19.16
+  },
+  {
+    "word": "the",
+    "start": 19.16,
+    "end": 19.34
+  },
+  {
+    "word": "mission",
+    "start": 19.34,
+    "end": 19.6
+  },
+  {
+    "word": "forward",
+    "start": 19.6,
+    "end": 20.08
+  },
+  {
+    "word": "and",
+    "start": 20.08,
+    "end": 20.6
+  },
+  {
+    "word": "people",
+    "start": 20.6,
+    "end": 20.92
+  },
+  {
+    "word": "feel",
+    "start": 20.92,
+    "end": 21.18
+  },
+  {
+    "word": "in",
+    "start": 21.18,
+    "end": 21.36
+  },
+  {
+    "word": "control",
+    "start": 21.36,
+    "end": 21.78
+  },
+  {
+    "word": "while",
+    "start": 21.78,
+    "end": 22.34
+  },
+  {
+    "word": "you",
+    "start": 22.34,
+    "end": 22.54
+  },
+  {
+    "word": "keep",
+    "start": 22.54,
+    "end": 22.76
+  },
+  {
+    "word": "strategic",
+    "start": 22.76,
+    "end": 23.32
+  },
+  {
+    "word": "control.",
+    "start": 23.32,
+    "end": 23.84
+  },
+  {
+    "word": "Then",
+    "start": 24.24,
+    "end": 24.54
+  },
+  {
+    "word": "back",
+    "start": 24.54,
+    "end": 24.82
+  },
+  {
+    "word": "it",
+    "start": 24.82,
+    "end": 24.98
+  },
+  {
+    "word": "with",
+    "start": 24.98,
+    "end": 25.16
+  },
+  {
+    "word": "execution.",
+    "start": 25.16,
+    "end": 25.8
+  },
+  {
+    "word": "Fast",
+    "start": 26.28,
+    "end": 26.48
+  },
+  {
+    "word": "prototype.",
+    "start": 26.48,
+    "end": 27.0
+  },
+  {
+    "word": "Clear",
+    "start": 27.54,
+    "end": 27.74
+  },
+  {
+    "word": "metric.",
+    "start": 27.74,
+    "end": 28.14
+  },
+  {
+    "word": "Tight",
+    "start": 28.52,
+    "end": 28.66
+  },
+  {
+    "word": "update.",
+    "start": 28.66,
+    "end": 29.08
+  },
+  {
+    "word": "You",
+    "start": 29.08,
+    "end": 29.54
+  },
+  {
+    "word": "are",
+    "start": 29.54,
+    "end": 29.66
+  },
+  {
+    "word": "not",
+    "start": 29.66,
+    "end": 29.9
+  },
+  {
+    "word": "being",
+    "start": 29.9,
+    "end": 30.22
+  },
+  {
+    "word": "reckless.",
+    "start": 30.22,
+    "end": 30.62
+  },
+  {
+    "word": "You",
+    "start": 31.0,
+    "end": 31.22
+  },
+  {
+    "word": "are",
+    "start": 31.22,
+    "end": 31.32
+  },
+  {
+    "word": "reducing",
+    "start": 31.32,
+    "end": 31.62
+  },
+  {
+    "word": "decision",
+    "start": 31.62,
+    "end": 32.2
+  },
+  {
+    "word": "load",
+    "start": 32.2,
+    "end": 32.44
+  },
+  {
+    "word": "for",
+    "start": 32.44,
+    "end": 32.66
+  },
+  {
+    "word": "people",
+    "start": 32.66,
+    "end": 32.94
+  },
+  {
+    "word": "above",
+    "start": 32.94,
+    "end": 33.22
+  },
+  {
+    "word": "you.",
+    "start": 33.22,
+    "end": 33.52
+  },
+  {
+    "word": "The",
+    "start": 33.96,
+    "end": 34.12
+  },
+  {
+    "word": "fastest",
+    "start": 34.12,
+    "end": 34.56
+  },
+  {
+    "word": "way",
+    "start": 34.56,
+    "end": 34.8
+  },
+  {
+    "word": "to",
+    "start": 34.8,
+    "end": 34.92
+  },
+  {
+    "word": "be",
+    "start": 34.92,
+    "end": 35.02
+  },
+  {
+    "word": "trusted",
+    "start": 35.02,
+    "end": 35.38
+  },
+  {
+    "word": "with",
+    "start": 35.38,
+    "end": 35.6
+  },
+  {
+    "word": "more",
+    "start": 35.6,
+    "end": 35.8
+  },
+  {
+    "word": "power",
+    "start": 35.8,
+    "end": 36.24
+  },
+  {
+    "word": "is",
+    "start": 36.24,
+    "end": 36.66
+  },
+  {
+    "word": "to",
+    "start": 36.66,
+    "end": 36.8
+  },
+  {
+    "word": "carry",
+    "start": 36.8,
+    "end": 37.06
+  },
+  {
+    "word": "weight",
+    "start": 37.06,
+    "end": 37.34
+  },
+  {
+    "word": "before",
+    "start": 37.34,
+    "end": 37.72
+  },
+  {
+    "word": "you",
+    "start": 37.72,
+    "end": 37.94
+  },
+  {
+    "word": "are",
+    "start": 37.94,
+    "end": 38.04
+  },
+  {
+    "word": "told.",
+    "start": 38.04,
+    "end": 38.3
+  }
+]

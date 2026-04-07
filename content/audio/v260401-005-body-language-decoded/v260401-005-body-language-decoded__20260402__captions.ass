@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,72,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,10,10,380,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.26,Default,,0,0,0,,Most people read body
+Dialogue: 0,0:00:01.26,0:00:03.24,Default,,0,0,0,,language completely wrong. Here
+Dialogue: 0,0:00:03.24,0:00:04.22,Default,,0,0,0,,is what dominant people
+Dialogue: 0,0:00:04.22,0:00:05.90,Default,,0,0,0,,actually watch for, and
+Dialogue: 0,0:00:05.90,0:00:06.60,Default,,0,0,0,,it is not what
+Dialogue: 0,0:00:06.60,0:00:07.82,Default,,0,0,0,,you think. They are
+Dialogue: 0,0:00:07.82,0:00:08.98,Default,,0,0,0,,not hunting for fake
+Dialogue: 0,0:00:08.98,0:00:10.72,Default,,0,0,0,,smiles. They are watching
+Dialogue: 0,0:00:10.72,0:00:12.36,Default,,0,0,0,,timing thresholds and stress
+Dialogue: 0,0:00:12.36,0:00:14.66,Default,,0,0,0,,leaks. First, micro expressions.
+Dialogue: 0,0:00:15.30,0:00:16.88,Default,,0,0,0,,Real emotion flashes for
+Dialogue: 0,0:00:16.88,0:00:17.68,Default,,0,0,0,,a fraction of a
+Dialogue: 0,0:00:17.68,0:00:18.84,Default,,0,0,0,,second before the social
+Dialogue: 0,0:00:18.84,0:00:21.30,Default,,0,0,0,,mask returns. Second, entry
+Dialogue: 0,0:00:21.30,0:00:23.08,Default,,0,0,0,,dynamic. High status people
+Dialogue: 0,0:00:23.08,0:00:24.14,Default,,0,0,0,,do not rush in.
+Dialogue: 0,0:00:24.38,0:00:25.06,Default,,0,0,0,,They pause at the
+Dialogue: 0,0:00:25.06,0:00:26.80,Default,,0,0,0,,doorway. Scan, then choose
+Dialogue: 0,0:00:26.80,0:00:28.70,Default,,0,0,0,,where attention lands. Third,
+Dialogue: 0,0:00:29.10,0:00:31.54,Default,,0,0,0,,posture chemistry. Expansive posture
+Dialogue: 0,0:00:31.54,0:00:33.14,Default,,0,0,0,,can raise testosterone around
+Dialogue: 0,0:00:33.14,0:00:34.40,Default,,0,0,0,,20 % and lower
+Dialogue: 0,0:00:34.40,0:00:36.84,Default,,0,0,0,,cortisol around 25%, which
+Dialogue: 0,0:00:36.84,0:00:37.94,Default,,0,0,0,,changes how your voice
+Dialogue: 0,0:00:37.94,0:00:39.12,Default,,0,0,0,,and eye contact are
+Dialogue: 0,0:00:39.12,0:00:41.78,Default,,0,0,0,,perceived. Stop asking what
+Dialogue: 0,0:00:41.78,0:00:43.00,Default,,0,0,0,,did they say? Ask
+Dialogue: 0,0:00:43.00,0:00:43.88,Default,,0,0,0,,when did their body
+Dialogue: 0,0:00:43.88,0:00:45.70,Default,,0,0,0,,contradict the script? That
+Dialogue: 0,0:00:45.70,0:00:47.18,Default,,0,0,0,,one question upgrades your
+Dialogue: 0,0:00:47.18,0:00:48.56,Default,,0,0,0,,social radar instantly.

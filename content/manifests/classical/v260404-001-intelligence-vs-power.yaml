@@ -1,0 +1,28 @@
+# Classical painting format manifest — Format #2
+# Run with: python3 -m pipeline.run_classical_format --manifest content/manifests/classical/v260404-001-intelligence-vs-power.yaml
+
+video_id: v260404-001-intelligence-vs-power
+script_path: content/scripts/v260401-004-intelligence-vs-power.txt
+format: classical_painting
+theme: power                    # drives Met/Artvee art search terms
+art_source: met                 # met | artvee | both
+art_count: 70                   # 70 images × 0.5s = 35s (matches ~40s script)
+
+# Fish Audio S2 — deepest authoritative male voice
+# Leave blank to use FISH_AUDIO_REFERENCE_ID env var or pipeline default
+voice_reference_id: ""
+tts_speed: 1.25                 # 1.25x per new pipeline spec — board-requested speed update
+
+# 3–5 word text fragments burned on screen at key timestamps
+# These are overlaid ON TOP of captions — use for maximum-impact phrases
+text_fragments:
+  - time: 1.0
+    text: "Intelligence is visible."
+  - time: 8.0
+    text: "Power stays hidden."
+  - time: 16.0
+    text: "They never explain."
+  - time: 24.0
+    text: "They just decide."
+  - time: 32.0
+    text: "That is the difference."

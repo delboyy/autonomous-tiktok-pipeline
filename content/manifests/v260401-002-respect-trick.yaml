@@ -1,0 +1,15 @@
+video_id: v260401-002-respect-trick
+script_path: content/scripts/v260401-002-respect-trick-clean.txt
+hook_id: tik16-05-respect-without-words
+research_ids: [3, 8, 5]
+format: practical_manipulation_hack
+visual_style: dark_cinematic
+voice_style: authoritative_calm
+target_duration_sec: 40
+voice_id: EXAVITQu4vr4xnSDxMaL
+visual_prompts:
+  - "9:16 vertical scene of high-status professional pausing at doorway before entering meeting room, cinematic low-key lighting"
+  - "slow-motion threshold entry with controlled body language, dark corporate interior, selective focus, dramatic shadows"
+  - "close-up of grounded stance and open shoulders, subtle breath control, monochrome palette with teal highlights"
+  - "conference room where one calm figure remains silent while others speak, visual emphasis on stillness and authority"
+  - "moody elevator-to-boardroom transition, deliberate pace, reflective surfaces, premium cinematic texture in vertical frame"

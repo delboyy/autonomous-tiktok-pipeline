@@ -1,0 +1,15 @@
+video_id: v260401-010-no-permission
+script_path: content/scripts/v260401-010-no-permission.txt
+hook_id: tik16-10-no-permission
+research_ids: [locus-control, 6, 35]
+format: stop_do_this_instead
+visual_style: dark_cinematic
+voice_style: authoritative_calm
+target_duration_sec: 65
+voice_id: EXAVITQu4vr4xnSDxMaL
+visual_prompts:
+  - "9:16 vertical executive making a bold unilateral move in a dark glass boardroom, no hesitation, cinematic noir lighting"
+  - "close-up of two options written on paper, one circled decisively, power framing in high-contrast shadow"
+  - "operator presenting a completed prototype to a superior who nods approval, trust-building through results, dark premium palette"
+  - "fast strategic action sequence with metrics on screen, controlled initiative not asking for permission, moody cinematic aesthetic"
+  - "final shot of someone at the top of a hierarchy moving with calm certainty, lowest rank visible in background reacting, dominance through action"

@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,72,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,10,10,380,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.86,Default,,0,0,0,,There is one thing
+Dialogue: 0,0:00:00.86,0:00:02.20,Default,,0,0,0,,every self -made person
+Dialogue: 0,0:00:02.20,0:00:03.62,Default,,0,0,0,,learns about human nature
+Dialogue: 0,0:00:03.62,0:00:04.92,Default,,0,0,0,,that no school will
+Dialogue: 0,0:00:04.92,0:00:06.20,Default,,0,0,0,,ever teach you, and
+Dialogue: 0,0:00:06.20,0:00:07.28,Default,,0,0,0,,most people figure it
+Dialogue: 0,0:00:07.28,0:00:08.54,Default,,0,0,0,,out too late. People
+Dialogue: 0,0:00:08.54,0:00:09.70,Default,,0,0,0,,do not move because
+Dialogue: 0,0:00:09.70,0:00:10.90,Default,,0,0,0,,your logic is perfect.
+Dialogue: 0,0:00:11.34,0:00:12.20,Default,,0,0,0,,People move when they
+Dialogue: 0,0:00:12.20,0:00:13.86,Default,,0,0,0,,feel understood and indebted.
+Dialogue: 0,0:00:14.28,0:00:16.10,Default,,0,0,0,,First tool, tactical empathy.
+Dialogue: 0,0:00:16.74,0:00:17.88,Default,,0,0,0,,Name their emotion before
+Dialogue: 0,0:00:17.88,0:00:19.36,Default,,0,0,0,,you pitch. You are
+Dialogue: 0,0:00:19.36,0:00:20.60,Default,,0,0,0,,worried this risks your
+Dialogue: 0,0:00:20.60,0:00:22.74,Default,,0,0,0,,reputation. That lowers resistance
+Dialogue: 0,0:00:22.74,0:00:24.20,Default,,0,0,0,,without giving away position.
+Dialogue: 0,0:00:24.92,0:00:26.88,Default,,0,0,0,,Second tool, structural holes.
+Dialogue: 0,0:00:26.88,0:00:28.26,Default,,0,0,0,,The person connected to
+Dialogue: 0,0:00:28.26,0:00:29.18,Default,,0,0,0,,two groups that do
+Dialogue: 0,0:00:29.18,0:00:30.72,Default,,0,0,0,,not talk, controls the
+Dialogue: 0,0:00:30.72,0:00:31.62,Default,,0,0,0,,flow of timing and
+Dialogue: 0,0:00:31.62,0:00:34.28,Default,,0,0,0,,information. Third tool, reciprocity
+Dialogue: 0,0:00:34.28,0:00:36.12,Default,,0,0,0,,trap. Give small, precise
+Dialogue: 0,0:00:36.12,0:00:37.78,Default,,0,0,0,,value first, and most
+Dialogue: 0,0:00:37.78,0:00:38.86,Default,,0,0,0,,people feel pressure to
+Dialogue: 0,0:00:38.86,0:00:40.22,Default,,0,0,0,,return it, often with
+Dialogue: 0,0:00:40.22,0:00:42.12,Default,,0,0,0,,bigger concessions. The hidden
+Dialogue: 0,0:00:42.12,0:00:43.96,Default,,0,0,0,,lesson is simple. Influence
+Dialogue: 0,0:00:43.96,0:00:46.02,Default,,0,0,0,,is engineered, not improvised.
+Dialogue: 0,0:00:46.46,0:00:48.08,Default,,0,0,0,,Build bridges, label emotions,
+Dialogue: 0,0:00:48.36,0:00:50.14,Default,,0,0,0,,give strategically. Then watch
+Dialogue: 0,0:00:50.14,0:00:50.82,Default,,0,0,0,,doors open.

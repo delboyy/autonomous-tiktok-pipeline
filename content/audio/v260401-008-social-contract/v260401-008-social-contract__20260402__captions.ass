@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,72,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,10,10,380,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.74,Default,,0,0,0,,There is a social
+Dialogue: 0,0:00:00.74,0:00:02.14,Default,,0,0,0,,contract most people never
+Dialogue: 0,0:00:02.14,0:00:03.34,Default,,0,0,0,,realize they are signing
+Dialogue: 0,0:00:03.34,0:00:04.50,Default,,0,0,0,,and the people who
+Dialogue: 0,0:00:04.50,0:00:05.66,Default,,0,0,0,,refuse to sign it
+Dialogue: 0,0:00:05.66,0:00:06.52,Default,,0,0,0,,are the ones who
+Dialogue: 0,0:00:06.52,0:00:07.60,Default,,0,0,0,,end up in charge.
+Dialogue: 0,0:00:08.06,0:00:09.18,Default,,0,0,0,,The contract is simple,
+Dialogue: 0,0:00:09.56,0:00:10.68,Default,,0,0,0,,do not disrupt group
+Dialogue: 0,0:00:10.68,0:00:11.98,Default,,0,0,0,,comfort and you will
+Dialogue: 0,0:00:11.98,0:00:13.18,Default,,0,0,0,,be accepted but never
+Dialogue: 0,0:00:13.18,0:00:15.36,Default,,0,0,0,,followed. Groups often choose
+Dialogue: 0,0:00:15.36,0:00:17.16,Default,,0,0,0,,plans nobody actually wants.
+Dialogue: 0,0:00:17.78,0:00:18.80,Default,,0,0,0,,That is the Abilene
+Dialogue: 0,0:00:18.80,0:00:21.16,Default,,0,0,0,,paradox. Why? In -group
+Dialogue: 0,0:00:21.16,0:00:22.66,Default,,0,0,0,,pressure punishes the first
+Dialogue: 0,0:00:22.66,0:00:24.58,Default,,0,0,0,,dissenter so everyone performs
+Dialogue: 0,0:00:24.58,0:00:26.72,Default,,0,0,0,,agreement. High performers who
+Dialogue: 0,0:00:26.72,0:00:27.96,Default,,0,0,0,,rise do the opposite.
+Dialogue: 0,0:00:27.96,0:00:29.76,Default,,0,0,0,,They break false consensus
+Dialogue: 0,0:00:29.76,0:00:31.18,Default,,0,0,0,,early with one clean
+Dialogue: 0,0:00:31.18,0:00:33.30,Default,,0,0,0,,question. Who here actually
+Dialogue: 0,0:00:33.30,0:00:35.18,Default,,0,0,0,,wants this outcome? Then
+Dialogue: 0,0:00:35.18,0:00:36.32,Default,,0,0,0,,they build structural whole
+Dialogue: 0,0:00:36.32,0:00:37.88,Default,,0,0,0,,advantage by connecting rooms
+Dialogue: 0,0:00:37.88,0:00:38.94,Default,,0,0,0,,that do not talk.
+Dialogue: 0,0:00:39.32,0:00:40.22,Default,,0,0,0,,The person who bridges
+Dialogue: 0,0:00:40.22,0:00:42.38,Default,,0,0,0,,disconnected groups controls information
+Dialogue: 0,0:00:42.38,0:00:44.22,Default,,0,0,0,,timing and timing controls
+Dialogue: 0,0:00:44.22,0:00:45.82,Default,,0,0,0,,power. If you keep
+Dialogue: 0,0:00:45.82,0:00:47.20,Default,,0,0,0,,signing the comfort contract,
+Dialogue: 0,0:00:47.60,0:00:49.12,Default,,0,0,0,,you stay useful, not
+Dialogue: 0,0:00:49.12,0:00:51.20,Default,,0,0,0,,influential. Break it once.
+Dialogue: 0,0:00:51.78,0:00:52.84,Default,,0,0,0,,Then become the bridge
+Dialogue: 0,0:00:52.84,0:00:53.84,Default,,0,0,0,,no one can bypass.

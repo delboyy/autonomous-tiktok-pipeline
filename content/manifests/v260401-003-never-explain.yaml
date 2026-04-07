@@ -1,0 +1,15 @@
+video_id: v260401-003-never-explain
+script_path: content/scripts/v260401-003-never-explain.txt
+hook_id: tik16-06-never-explain
+research_ids: [5, 29, 32]
+format: behavioral_pattern_reveal
+visual_style: dark_cinematic
+voice_style: authoritative_calm
+target_duration_sec: 45
+voice_id: EXAVITQu4vr4xnSDxMaL
+visual_prompts:
+  - "9:16 executive in dark office giving short answer then holding silence, others waiting, cinematic tension"
+  - "close-up of composed face during difficult question, minimal expression, high-contrast lighting, noir style"
+  - "soundwave graphic fading into silence over boardroom scene, dominance through pause, moody vertical aesthetic"
+  - "two negotiators at table, one over-explaining with papers, other calm and still, stark shadow composition"
+  - "final shot of confident figure leaving meeting room while others keep talking, restrained power, cinematic dark palette"

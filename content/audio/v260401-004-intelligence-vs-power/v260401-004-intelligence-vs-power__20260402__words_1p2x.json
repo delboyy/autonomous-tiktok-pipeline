@@ -1,0 +1,642 @@
+[
+  {
+    "word": "Why",
+    "start": 0.0,
+    "end": 0.2
+  },
+  {
+    "word": "the",
+    "start": 0.2,
+    "end": 0.36
+  },
+  {
+    "word": "smartest",
+    "start": 0.36,
+    "end": 0.64
+  },
+  {
+    "word": "person",
+    "start": 0.64,
+    "end": 0.96
+  },
+  {
+    "word": "in",
+    "start": 0.96,
+    "end": 1.08
+  },
+  {
+    "word": "the",
+    "start": 1.08,
+    "end": 1.18
+  },
+  {
+    "word": "room",
+    "start": 1.18,
+    "end": 1.36
+  },
+  {
+    "word": "is",
+    "start": 1.36,
+    "end": 1.54
+  },
+  {
+    "word": "almost",
+    "start": 1.54,
+    "end": 1.82
+  },
+  {
+    "word": "never",
+    "start": 1.82,
+    "end": 2.06
+  },
+  {
+    "word": "the",
+    "start": 2.06,
+    "end": 2.22
+  },
+  {
+    "word": "most",
+    "start": 2.22,
+    "end": 2.36
+  },
+  {
+    "word": "powerful,",
+    "start": 2.36,
+    "end": 2.78
+  },
+  {
+    "word": "and",
+    "start": 3.08,
+    "end": 3.28
+  },
+  {
+    "word": "the",
+    "start": 3.28,
+    "end": 3.4
+  },
+  {
+    "word": "one",
+    "start": 3.4,
+    "end": 3.58
+  },
+  {
+    "word": "skill",
+    "start": 3.58,
+    "end": 3.86
+  },
+  {
+    "word": "that",
+    "start": 3.86,
+    "end": 4.04
+  },
+  {
+    "word": "actually",
+    "start": 4.04,
+    "end": 4.32
+  },
+  {
+    "word": "determines",
+    "start": 4.32,
+    "end": 4.74
+  },
+  {
+    "word": "who",
+    "start": 4.74,
+    "end": 5.04
+  },
+  {
+    "word": "wins,",
+    "start": 5.04,
+    "end": 5.44
+  },
+  {
+    "word": "intelligence",
+    "start": 5.84,
+    "end": 6.24
+  },
+  {
+    "word": "solves",
+    "start": 6.24,
+    "end": 6.66
+  },
+  {
+    "word": "problems,",
+    "start": 6.66,
+    "end": 7.16
+  },
+  {
+    "word": "power",
+    "start": 7.52,
+    "end": 7.76
+  },
+  {
+    "word": "decides",
+    "start": 7.76,
+    "end": 8.12
+  },
+  {
+    "word": "which",
+    "start": 8.12,
+    "end": 8.36
+  },
+  {
+    "word": "problems",
+    "start": 8.36,
+    "end": 8.76
+  },
+  {
+    "word": "get",
+    "start": 8.76,
+    "end": 8.96
+  },
+  {
+    "word": "solved.",
+    "start": 8.96,
+    "end": 9.34
+  },
+  {
+    "word": "Most",
+    "start": 9.74,
+    "end": 9.88
+  },
+  {
+    "word": "people",
+    "start": 9.88,
+    "end": 10.14
+  },
+  {
+    "word": "miss",
+    "start": 10.14,
+    "end": 10.38
+  },
+  {
+    "word": "that",
+    "start": 10.38,
+    "end": 10.58
+  },
+  {
+    "word": "distinction",
+    "start": 10.58,
+    "end": 10.96
+  },
+  {
+    "word": "and",
+    "start": 10.96,
+    "end": 11.16
+  },
+  {
+    "word": "stay",
+    "start": 11.16,
+    "end": 11.36
+  },
+  {
+    "word": "invisible.",
+    "start": 11.36,
+    "end": 11.76
+  },
+  {
+    "word": "Status",
+    "start": 12.26,
+    "end": 12.52
+  },
+  {
+    "word": "has",
+    "start": 12.52,
+    "end": 12.74
+  },
+  {
+    "word": "two",
+    "start": 12.74,
+    "end": 12.98
+  },
+  {
+    "word": "lanes,",
+    "start": 12.98,
+    "end": 13.2
+  },
+  {
+    "word": "prestige",
+    "start": 13.52,
+    "end": 13.72
+  },
+  {
+    "word": "and",
+    "start": 13.72,
+    "end": 14.1
+  },
+  {
+    "word": "dominance.",
+    "start": 14.1,
+    "end": 14.46
+  },
+  {
+    "word": "Prestige",
+    "start": 15.04,
+    "end": 15.54
+  },
+  {
+    "word": "makes",
+    "start": 15.54,
+    "end": 15.68
+  },
+  {
+    "word": "people",
+    "start": 15.68,
+    "end": 16.0
+  },
+  {
+    "word": "admire",
+    "start": 16.0,
+    "end": 16.26
+  },
+  {
+    "word": "you,",
+    "start": 16.26,
+    "end": 16.6
+  },
+  {
+    "word": "dominance",
+    "start": 16.9,
+    "end": 17.18
+  },
+  {
+    "word": "makes",
+    "start": 17.18,
+    "end": 17.44
+  },
+  {
+    "word": "people",
+    "start": 17.44,
+    "end": 17.74
+  },
+  {
+    "word": "comply.",
+    "start": 17.74,
+    "end": 18.12
+  },
+  {
+    "word": "Top",
+    "start": 18.64,
+    "end": 18.76
+  },
+  {
+    "word": "operators",
+    "start": 18.76,
+    "end": 19.26
+  },
+  {
+    "word": "blend",
+    "start": 19.26,
+    "end": 19.52
+  },
+  {
+    "word": "both,",
+    "start": 19.52,
+    "end": 19.86
+  },
+  {
+    "word": "then",
+    "start": 20.22,
+    "end": 20.34
+  },
+  {
+    "word": "protect",
+    "start": 20.34,
+    "end": 20.64
+  },
+  {
+    "word": "their",
+    "start": 20.64,
+    "end": 20.86
+  },
+  {
+    "word": "decision",
+    "start": 20.86,
+    "end": 21.16
+  },
+  {
+    "word": "energy",
+    "start": 21.16,
+    "end": 21.52
+  },
+  {
+    "word": "by",
+    "start": 21.52,
+    "end": 21.78
+  },
+  {
+    "word": "designing",
+    "start": 21.78,
+    "end": 22.12
+  },
+  {
+    "word": "the",
+    "start": 22.12,
+    "end": 22.28
+  },
+  {
+    "word": "room",
+    "start": 22.28,
+    "end": 22.46
+  },
+  {
+    "word": "before",
+    "start": 22.46,
+    "end": 22.72
+  },
+  {
+    "word": "debate",
+    "start": 22.72,
+    "end": 22.98
+  },
+  {
+    "word": "even",
+    "start": 22.98,
+    "end": 23.28
+  },
+  {
+    "word": "starts.",
+    "start": 23.28,
+    "end": 23.54
+  },
+  {
+    "word": "Agenda",
+    "start": 24.04,
+    "end": 24.38
+  },
+  {
+    "word": "first,",
+    "start": 24.38,
+    "end": 24.66
+  },
+  {
+    "word": "options",
+    "start": 25.0,
+    "end": 25.3
+  },
+  {
+    "word": "pre",
+    "start": 25.3,
+    "end": 25.48
+  },
+  {
+    "word": "-filtered,",
+    "start": 25.48,
+    "end": 25.82
+  },
+  {
+    "word": "timelines",
+    "start": 26.16,
+    "end": 26.42
+  },
+  {
+    "word": "fixed,",
+    "start": 26.42,
+    "end": 26.86
+  },
+  {
+    "word": "that",
+    "start": 27.18,
+    "end": 27.32
+  },
+  {
+    "word": "is",
+    "start": 27.32,
+    "end": 27.44
+  },
+  {
+    "word": "not",
+    "start": 27.44,
+    "end": 27.62
+  },
+  {
+    "word": "luck,",
+    "start": 27.62,
+    "end": 27.88
+  },
+  {
+    "word": "that",
+    "start": 28.12,
+    "end": 28.2
+  },
+  {
+    "word": "is",
+    "start": 28.2,
+    "end": 28.34
+  },
+  {
+    "word": "leverage.",
+    "start": 28.34,
+    "end": 28.64
+  },
+  {
+    "word": "Then",
+    "start": 28.64,
+    "end": 29.38
+  },
+  {
+    "word": "they",
+    "start": 29.38,
+    "end": 29.56
+  },
+  {
+    "word": "use",
+    "start": 29.56,
+    "end": 29.68
+  },
+  {
+    "word": "strategic",
+    "start": 29.68,
+    "end": 30.08
+  },
+  {
+    "word": "vulnerability.",
+    "start": 30.08,
+    "end": 30.62
+  },
+  {
+    "word": "One",
+    "start": 31.18,
+    "end": 31.32
+  },
+  {
+    "word": "controlled",
+    "start": 31.32,
+    "end": 31.68
+  },
+  {
+    "word": "admission",
+    "start": 31.68,
+    "end": 32.06
+  },
+  {
+    "word": "like",
+    "start": 32.06,
+    "end": 32.24
+  },
+  {
+    "word": "here",
+    "start": 32.24,
+    "end": 32.5
+  },
+  {
+    "word": "is",
+    "start": 32.5,
+    "end": 32.64
+  },
+  {
+    "word": "the",
+    "start": 32.64,
+    "end": 32.72
+  },
+  {
+    "word": "risk",
+    "start": 32.72,
+    "end": 32.96
+  },
+  {
+    "word": "I",
+    "start": 32.96,
+    "end": 33.12
+  },
+  {
+    "word": "underestimated,",
+    "start": 33.12,
+    "end": 33.96
+  },
+  {
+    "word": "raises",
+    "start": 34.1,
+    "end": 34.32
+  },
+  {
+    "word": "trust",
+    "start": 34.32,
+    "end": 34.66
+  },
+  {
+    "word": "without",
+    "start": 34.66,
+    "end": 34.96
+  },
+  {
+    "word": "losing",
+    "start": 34.96,
+    "end": 35.26
+  },
+  {
+    "word": "authority.",
+    "start": 35.26,
+    "end": 35.7
+  },
+  {
+    "word": "If",
+    "start": 36.16,
+    "end": 36.3
+  },
+  {
+    "word": "you",
+    "start": 36.3,
+    "end": 36.4
+  },
+  {
+    "word": "want",
+    "start": 36.4,
+    "end": 36.56
+  },
+  {
+    "word": "influence,",
+    "start": 36.56,
+    "end": 36.92
+  },
+  {
+    "word": "stop",
+    "start": 37.28,
+    "end": 37.56
+  },
+  {
+    "word": "proving",
+    "start": 37.56,
+    "end": 37.88
+  },
+  {
+    "word": "you",
+    "start": 37.88,
+    "end": 38.06
+  },
+  {
+    "word": "are",
+    "start": 38.06,
+    "end": 38.16
+  },
+  {
+    "word": "smartest.",
+    "start": 38.16,
+    "end": 38.52
+  },
+  {
+    "word": "Start",
+    "start": 38.9,
+    "end": 39.08
+  },
+  {
+    "word": "shaping",
+    "start": 39.08,
+    "end": 39.38
+  },
+  {
+    "word": "the",
+    "start": 39.38,
+    "end": 39.56
+  },
+  {
+    "word": "conditions",
+    "start": 39.56,
+    "end": 39.84
+  },
+  {
+    "word": "people",
+    "start": 39.84,
+    "end": 40.12
+  },
+  {
+    "word": "decide",
+    "start": 40.12,
+    "end": 40.46
+  },
+  {
+    "word": "inside.",
+    "start": 40.46,
+    "end": 40.86
+  },
+  {
+    "word": "That",
+    "start": 41.22,
+    "end": 41.38
+  },
+  {
+    "word": "is",
+    "start": 41.38,
+    "end": 41.5
+  },
+  {
+    "word": "the",
+    "start": 41.5,
+    "end": 41.6
+  },
+  {
+    "word": "real",
+    "start": 41.6,
+    "end": 41.82
+  },
+  {
+    "word": "promotion",
+    "start": 41.82,
+    "end": 42.2
+  },
+  {
+    "word": "skill.",
+    "start": 42.2,
+    "end": 42.52
+  }
+]

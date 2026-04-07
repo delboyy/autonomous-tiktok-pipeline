@@ -1,0 +1,30 @@
+# Classical painting format manifest — Format #2 — ds-007
+# Run with: python3 -m pipeline.run_classical_format --manifest content/manifests/classical/v260404-007-generals-skull-on-table.yaml
+# Theme: The General's Skull on the Table — memento mori as weapon, not weakness
+# Painting aesthetic: Caravaggio Vanitas, skull still-lifes, death/mortality imagery, dramatic chiaroscuro
+
+video_id: v260404-007-generals-skull-on-table
+script_path: content/scripts/v260404-007-generals-skull-on-table.txt
+format: classical_painting
+theme: fear                     # drives Met/Artvee art search — death, skull, vanitas, memento mori, dark allegory
+art_source: both                # met + artvee for maximum skull/vanitas selection
+art_count: 84                   # 84 images × 0.5s = 42s (matches 42s script)
+
+# Fish Audio S2 — deepest, most grave authoritative male voice
+# Delivery: slow, funereal. This should sound like a eulogy.
+voice_reference_id: ""          # uses FISH_AUDIO_REFERENCE_ID env or pipeline default (fe0b21aebda94c06846762e5d0e9daa9)
+tts_speed: 1.25                 # 1.25x per new pipeline spec — board-requested speed update
+
+# 3–5 word text fragments burned on screen at key timestamps
+# Chosen for maximum mortality-salience impact — these are the knife-twist lines
+text_fragments:
+  - time: 1.0
+    text: "Death was the weapon."
+  - time: 9.0
+    text: "Memento mori."
+  - time: 19.5
+    text: "The skull clears the table."
+  - time: 28.5
+    text: "They felt the clock."
+  - time: 40.5
+    text: "Put the skull on your table."

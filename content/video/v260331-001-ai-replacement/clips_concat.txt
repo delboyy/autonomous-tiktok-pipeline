@@ -1,0 +1,5 @@
+file '/Users/a1/Projects/TIKTOK/content/visuals/v260331-001-ai-replacement/clip-01.mp4'
+file '/Users/a1/Projects/TIKTOK/content/visuals/v260331-001-ai-replacement/clip-02.mp4'
+file '/Users/a1/Projects/TIKTOK/content/visuals/v260331-001-ai-replacement/clip-03.mp4'
+file '/Users/a1/Projects/TIKTOK/content/visuals/v260331-001-ai-replacement/clip-04.mp4'
+file '/Users/a1/Projects/TIKTOK/content/visuals/v260331-001-ai-replacement/clip-05.mp4'

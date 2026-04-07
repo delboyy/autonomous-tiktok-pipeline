@@ -1,0 +1,15 @@
+video_id: v260401-005-body-language-decoded
+script_path: content/scripts/v260401-005-body-language-decoded.txt
+hook_id: tik16-03-body-language-decoded
+research_ids: [33, 8, 3]
+format: wrong_belief_correction
+visual_style: dark_cinematic
+voice_style: authoritative_calm
+target_duration_sec: 45
+voice_id: EXAVITQu4vr4xnSDxMaL
+visual_prompts:
+  - "9:16 threshold moment, high-status professional pauses at doorway and scans room before entering, cinematic low-key light"
+  - "ultra close-up of face showing fleeting micro-expression under controlled smile, dramatic contrast, vertical frame"
+  - "conference room sequence highlighting mismatch between confident words and tense body signals, noir office mood"
+  - "expansive posture silhouette against glass skyline, breath steady, cortisol-to-calm transformation visual metaphor"
+  - "dominant figure entering slowly while room attention shifts in unison, dark cinematic texture and shallow depth"

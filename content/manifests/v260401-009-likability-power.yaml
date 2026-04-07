@@ -1,0 +1,15 @@
+video_id: v260401-009-likability-power
+script_path: content/scripts/v260401-009-likability-power.txt
+hook_id: tik16-09-likability-power
+research_ids: [35, 29, 36]
+format: counterintuitive_reframing
+visual_style: dark_cinematic
+voice_style: authoritative_calm
+target_duration_sec: 45
+voice_id: EXAVITQu4vr4xnSDxMaL
+visual_prompts:
+  - "9:16 vertical scene of calm leader earning cooperation through warmth while others relax, dark cinematic corporate setting"
+  - "small favor request exchanged in upscale office hallway, subtle Ben Franklin effect dynamic, moody lighting"
+  - "competence signaled through results board and peer endorsements instead of self-promotion, refined noir business style"
+  - "strategic vulnerability moment in private conversation, trust visibly increasing without loss of authority, high contrast"
+  - "final shot of respected operator surrounded by willing allies, likability and power fused, dark premium palette"

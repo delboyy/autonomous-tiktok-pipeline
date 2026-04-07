@@ -1,0 +1,15 @@
+video_id: v260401-004-intelligence-vs-power
+script_path: content/scripts/v260401-004-intelligence-vs-power.txt
+hook_id: tik16-02-intelligence-vs-power
+research_ids: [22, 6, 36]
+format: counterintuitive_truth
+visual_style: dark_cinematic
+voice_style: authoritative_calm
+target_duration_sec: 45
+voice_id: EXAVITQu4vr4xnSDxMaL
+visual_prompts:
+  - "9:16 vertical boardroom scene where highly analytical person is ignored while calm executive controls agenda, dark cinematic lighting"
+  - "split-screen prestige vs dominance, one side respected mentor figure, other side intimidating decision maker, noir corporate aesthetic"
+  - "close-up of hand arranging meeting agenda cards before others arrive, symbolizing decision architecture, moody shadows"
+  - "executive sharing controlled vulnerability in one-on-one conversation, trust shift visible, soft key light with deep contrast"
+  - "final shot of person standing at head of table while others wait for direction, restrained power, cinematic dark palette"

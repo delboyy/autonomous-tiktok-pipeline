@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,72,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,10,10,380,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.16,Default,,0,0,0,,Why the smartest person
+Dialogue: 0,0:00:01.16,0:00:01.82,Default,,0,0,0,,in the room is
+Dialogue: 0,0:00:01.82,0:00:02.82,Default,,0,0,0,,almost never the most
+Dialogue: 0,0:00:02.82,0:00:04.28,Default,,0,0,0,,powerful, and the one
+Dialogue: 0,0:00:04.28,0:00:05.70,Default,,0,0,0,,skill that actually determines
+Dialogue: 0,0:00:05.70,0:00:08.00,Default,,0,0,0,,who wins, intelligence solves
+Dialogue: 0,0:00:08.00,0:00:10.04,Default,,0,0,0,,problems, power decides which
+Dialogue: 0,0:00:10.04,0:00:11.84,Default,,0,0,0,,problems get solved. Most
+Dialogue: 0,0:00:11.84,0:00:13.16,Default,,0,0,0,,people miss that distinction
+Dialogue: 0,0:00:13.16,0:00:15.02,Default,,0,0,0,,and stay invisible. Status
+Dialogue: 0,0:00:15.02,0:00:16.46,Default,,0,0,0,,has two lanes, prestige
+Dialogue: 0,0:00:16.46,0:00:18.80,Default,,0,0,0,,and dominance. Prestige makes
+Dialogue: 0,0:00:18.80,0:00:20.74,Default,,0,0,0,,people admire you. Dominance
+Dialogue: 0,0:00:20.74,0:00:22.52,Default,,0,0,0,,makes people comply. Top
+Dialogue: 0,0:00:22.52,0:00:24.40,Default,,0,0,0,,operators blend both, then
+Dialogue: 0,0:00:24.40,0:00:25.84,Default,,0,0,0,,protect their decision energy
+Dialogue: 0,0:00:25.84,0:00:26.94,Default,,0,0,0,,by designing the room
+Dialogue: 0,0:00:26.94,0:00:28.26,Default,,0,0,0,,before debate even starts.
+Dialogue: 0,0:00:28.26,0:00:30.58,Default,,0,0,0,,Agenda first, options pre
+Dialogue: 0,0:00:30.58,0:00:32.26,Default,,0,0,0,,-filtered, time lines fixed.
+Dialogue: 0,0:00:32.54,0:00:33.44,Default,,0,0,0,,That is not luck,
+Dialogue: 0,0:00:33.72,0:00:35.28,Default,,0,0,0,,that is leverage. Then
+Dialogue: 0,0:00:35.28,0:00:36.78,Default,,0,0,0,,they use strategic vulnerability.
+Dialogue: 0,0:00:37.36,0:00:38.68,Default,,0,0,0,,One controlled admission like
+Dialogue: 0,0:00:38.68,0:00:39.54,Default,,0,0,0,,here is the risk
+Dialogue: 0,0:00:39.54,0:00:41.56,Default,,0,0,0,,I underestimated raises trust
+Dialogue: 0,0:00:41.56,0:00:43.56,Default,,0,0,0,,without losing authority. If
+Dialogue: 0,0:00:43.56,0:00:45.06,Default,,0,0,0,,you want influence, stop
+Dialogue: 0,0:00:45.06,0:00:46.20,Default,,0,0,0,,proving you are smartest.
+Dialogue: 0,0:00:46.66,0:00:47.82,Default,,0,0,0,,Start shaping the conditions
+Dialogue: 0,0:00:47.82,0:00:49.66,Default,,0,0,0,,people decide inside. That
+Dialogue: 0,0:00:49.66,0:00:50.64,Default,,0,0,0,,is the real promotion
+Dialogue: 0,0:00:50.64,0:00:51.02,Default,,0,0,0,,skill.
